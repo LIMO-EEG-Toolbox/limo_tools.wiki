@@ -42,6 +42,10 @@ _(myname)_(stat)_of_Betas.mat -- this file is a structure called Data.
 _Data.stat_ contains the summary statistics. For instance Data.mean contains in the last dimension the lower bound of the CI, mean and upper bound of the CI for a given Beta (column of the design matrix).  
 _Data.limo_ contains info needed to build a meaningful plot (time, sampling, channels).  
 
+_(myname)_single_subjects_Betas.mat -- this file is a structure called Data  
+_Data.data_ contains the betas values of all subjects for the condition selected
+_Data.limo_ contains info needed to build a meaningful plot (time, sampling, channels).  
+
 ## Summary stats for ERP data
 
 ### Pre-requisite

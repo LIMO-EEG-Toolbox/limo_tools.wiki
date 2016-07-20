@@ -38,7 +38,7 @@ By iteratively asking you to select files, you can compare conditions (e.g. mean
 
 ### What is saved on the drive?
 
-_(myname)_(stat)_of_Betas.mat_ -- this file is a structure called Data.  
+_(myname)_(stat)_of_Betas.mat -- this file is a structure called Data.  
 _Data.stat_ contains the summary statistics. For instance Data.mean contains in the last dimension the lower bound of the CI, mean and upper bound of the CI for a given Beta (column of the design matrix).  
 _Data.limo_ contains info needed to build a meaningful plot (time, sampling, channels).  
 
@@ -74,10 +74,10 @@ The same principle applies to plot single subjects, simply select the file calle
 
 ### What is saved on the drive?
 
-_(myname)_(stat1)_of_(stat2).mat_ (for instance myname_Means_of_Means.mat) -- this file is a structure called Data  
+_(myname)_(stat1)_of_(stat2).mat (for instance myname_Means_of_Means.mat) -- this file is a structure called Data  
 _Data.stat_ contains the summary statistics. For instance Data.mean contains in the last dimension the lower bound of the CI, mean and upper bound of the CI for a given Beta (column of the design matrix).  
 _Data.limo_ contains info needed to build a meaningful plot (time, sampling, channels).  
 
-_(myname)_single_subjects_(stat1).mat_ (for instance myname_single_subjects_Means.mat)  -- this file is a structure called Data  
+_(myname)_single_subjects_(stat1).mat (for instance myname_single_subjects_Means.mat)  -- this file is a structure called Data  
 _Data.stat_ contains the summary statistics. For instance Data.mean contains in the last dimension the average of each subject.  
 _Data.limo_ contains info needed to build a meaningful plot (time, sampling, channels).  

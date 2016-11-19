@@ -2,26 +2,26 @@
 
 ## At import
 
-LIMO.Level                   = 1  
+_LIMO.Level = 1_  
 
-LIMO.data                     = information about the data  
-LIMO.data.data_dir            = directory where to read them    
-LIMO.data.data                = file name  
-LIMO.data.chanlocs            = import channel location information  
-LIMO.data.start               = when to start the analysis  
-LIMO.data.end                 = when to stop the analysis  
-LIMO.data.sampling_rate       = sampliong rate of the data  
-LIMO.data.Cat                 = Categorical variable(s)  
-LIMO.data.Cont                = Continuous variable(s)  
-LIMO.data.neighbouring_matrix = matrix describing which electrodes are neighbours if bootstrap  
+_LIMO.data_                     = information about the data  
+_LIMO.data.data_dir_            = directory where to read them    
+_LIMO.data.data_                = file name  
+_LIMO.data.chanlocs_            = import channel location information  
+_LIMO.data.start_               = when to start the analysis  
+_LIMO.data.end_                 = when to stop the analysis  
+_LIMO.data.sampling_rate_       = sampliong rate of the data  
+_LIMO.data.Cat_                 = Categorical variable(s)  
+_LIMO.data.Cont_                = Continuous variable(s)  
+_LIMO.data.neighbouring_matrix_ = matrix describing which electrodes are neighbours if bootstrap  
 
-LIMO.design                   = information about the design 
-LIMO.design.fullfactorial     = 0/1 specify if interaction should be included  
-LIMO.design.zscore            = 0/1 zscoring of continuous regressors  
-LIMO.design.method            = 'OLS',’WLS’ or ‘IRLS’ by default we use a weighted least squares approach but ordinary least squares are useful if you don't have enough frames relative to the total number of trials. Iterative reweighted least squares (different weights per frames) can also be used  
-LIMO.design.type_of_analysis  = ‘Mass-univariate’ 
-LIMO.design.bootstrap         = 0/1 indicates if bootstrap should be performed or not (by default 0 for group studies)  
-LIMO.design.tfce              = 0/1 indicates to compute TFCE or not  
+_LIMO.design_                   = information about the design 
+_LIMO.design.fullfactorial_     = 0/1 specify if interaction should be included  
+_LIMO.design.zscore_            = 0/1 zscoring of continuous regressors  
+_LIMO.design.method_            = 'OLS',’WLS’ or ‘IRLS’ by default we use a weighted least squares approach but ordinary least squares are useful if you don't have enough frames relative to the total number of trials. Iterative reweighted least squares (different weights per frames) can also be used  
+_LIMO.design.type_of_analysis  = ‘Mass-univariate’ 
+_LIMO.design.bootstrap_         = 0/1 indicates if bootstrap should be performed or not (by default 0 for group studies)  
+_LIMO.design.tfce_              = 0/1 indicates to compute TFCE or not  
 
 ## creation of the design matrix (limo_design_matrix.m)
 

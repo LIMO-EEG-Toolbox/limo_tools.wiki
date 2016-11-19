@@ -3,34 +3,45 @@
 ## At import
 
 LIMO.Level                    = 1
+
 LIMO.data                     = information about the data
+
 LIMO.data.data_dir            = directory where to read them
+
 LIMO.data.data                = file name
+
 LIMO.data.chanlocs            = import channel location information
+
 LIMO.data.start               = when to start the analysis
+
 LIMO.data.end                 = when to stop the analysis
+
 LIMO.data.sampling_rate       = sampliong rate of the data
+
 LIMO.data.Cat                 = Categorical variable(s)      
+
 LIMO.data.Cont                = Continuous variable(s)  
-LIMO.data.neighbouring_matrix = matrix describing which electrodes 
-                                are neighbourghs if bootstrap
+
+LIMO.data.neighbouring_matrix = matrix describing which electrodes are neighbours if bootstrap
+
  
 LIMO.design                   = information about the design 
-LIMO.design.fullfactorial     = 0/1 specify if interaction should 
-                                be included
+
+LIMO.design.fullfactorial     = 0/1 specify if interaction should be included
+
 LIMO.design.zscore            = 0/1 zscoring of continuous regressors
-LIMO.design.method            = 'OLS',’WLS’ or ‘IRLS’ by default we 
-                                use an ordinary least square approach 
-                                but weighted least squares (one 
-                                weight per trial – still in     
-                                validationor iterative reweighted 
-                                least squares (different weights per 
-                                time frames) can be used 
-                                – to be validated
+
+LIMO.design.method            = 'OLS',’WLS’ or ‘IRLS’ by default we use a weighted least squares approach 
+                                but ordinary least squares are useful if you don't have enough frames relative to the total                         
+                                number of trials. Iterative reweighted least squares (different weights per frames) can
+                                also be used
+
 LIMO.design.type_of_analysis  = ‘Mass-univariate’ 
+
 LIMO.design.bootstrap         = 0/1 indicates if bootstrap should be 
                                 performed or not (by default 0 for 
                                 group studies)  
+
 LIMO.design.tfce              = 0/1 indicates to compute TFCE or not  
 
 ## creation of the design matrix (limo_design_matrix.m)

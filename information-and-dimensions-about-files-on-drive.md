@@ -81,6 +81,7 @@ dimension [channels x frames x cB/t/p values x number of bootstraps].
 ## H0_ess_X.mat
 dimension [channels x frames x cB/F/p values x number of bootstraps]. 
 
+---------------------------------------------------------------------------------------------------------------------------
 _if tfce is selected at import, we have similar files as above but computed with tfce:_
 
 ## tfce_R2
@@ -127,7 +128,7 @@ dimension [channels x frames x number of bootstraps].
 ## tfce_H0_ess_X.mat
 dimension [channels x frames x number of bootstraps]. 
 
-# 1st level analysis using mass univariate approach
+# 2nd level analysis using mass univariate approach
 
 ## LIMO.mat
 The structure that contains all the information related to the data and the model

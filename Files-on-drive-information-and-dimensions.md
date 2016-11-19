@@ -2,6 +2,10 @@
 
 In the subject analysis folder, the data, parameters and results are saved
 
+## LIMO.mat
+The structure that contains all the information related to the data and the model
+see 
+
 ## Yr.mat
 the EEG single trial data reorganized to fit X, that is grouped by conditions if Cat ~=0
 dimension [channels x frames x trials]
@@ -32,49 +36,99 @@ dimension [channels x frames x F/p values)
 
 ## Covariate_effect_X
 refers to the effect of a continuous regressor
-dimension [electrodes x time frames x F/p values).
+dimension [channels x frames x F/p values).
 
 ## semi_partial_coef_X.mat
-refers to the semi-partial coefficient of a factor (defined by LIMO.design.nb_conditions) or a covariate (defined in LIMO.design.nb_continuous), dimension [electrodes x frames x R2/F/p values]. 
+refers to the semi-partial coefficient of a factor (defined by LIMO.design.nb_conditions) or a covariate (defined in LIMO.design.nb_continuous)
+dimension [channels x frames x R2/F/p values]. 
 
-## con_X.mat: refers to a t contrast, dimension [electrodes x frames x cB/standard error/df/t/p values].
-## ess_X.mat: refers to a F contrast, dimension [electrodes x frames x cB/standard error/df/t/p values].
+## con_X.mat
+refers to a t contrast
+dimension [channels x frames x cB/standard error/df/t/p values]
 
-_if bootstrap is selected at import, in the newly created H0 subfolder we have:_
+## ess_X.mat
+refers to a F contrast
+dimension [channels x frames x cB/standard error/df/t/p values].
 
-boot_table: the resampling table used, dimension [number of trials x number of bootstraps]
-H0_Betas: dimension [electrodes x time frames x number of parameters in the model (columns of X) x number of bootstraps]
-H0_R2: dimension: [electrodes x time frames x R2/F/p values x number of bootstraps]
-H0_Condition_effect_X: dimension [electrodes x time frames x F/p values x number of bootstraps]
-H0_Interaction_effect_X: dimension [electrodes x time frames x F/p values x number of bootstraps]
-H0_Covariate_effect_X: dimension [electrodes x time frames x F/p values x number of bootstraps]
-H0_semi_partial_coef_X.mat: dimension [electrodes x frames x R2/F/p values x number of bootstraps]. 
-H0_con_X.mat: dimension [electrodes x frames x cB/t/p values x number of bootstraps].  
-H0_ess_X.mat: dimension [electrodes x frames x cB/F/p values x number of bootstraps]. 
+_if bootstrap is selected at import, in the newly created H0 subfolder we have similar files computed under H0 with n bootstrap (by default 800):_
 
+## boot_table
+the resampling table used
+dimension [number of trials x number of bootstraps]
 
---- adding tfce, in the TFCE subfolder
+## H0_Betas
+dimension [channels x frames x number of parameters in the model (columns of X) x number of bootstraps]
 
-tfce_R2: dimension: dimension [electrodes x time frames]
-tfce_Condition_effect_X: dimension [electrodes x time frames]
-tfce_Interaction_effect_X: dimension [electrodes x time frames]
-tfce_Covariate_effect_X: dimension [electrodes x time frames]
-tfce_semi_partial_coef_X.mat: dimension [electrodes x frames]. 
-tfce_con_X.mat: dimension [electrodes x frames].  
-tfce_ess_X.mat: dimension [electrodes x frames]. 
+## H0_R2
+dimension: [channels x frames x R2/F/p values x number of bootstraps]
+
+## H0_Condition_effect_X
+dimension [channels x frames x F/p values x number of bootstraps]
+
+## H0_Interaction_effect_X
+dimension [channels x frames x F/p values x number of bootstraps]
+
+## H0_Covariate_effect_X
+dimension [channels x frames x F/p values x number of bootstraps]
+
+## H0_semi_partial_coef_X.mat
+dimension [channels x frames x R2/F/p values x number of bootstraps]. 
+
+## H0_con_X.mat
+dimension [channels x frames x cB/t/p values x number of bootstraps].  
+
+## H0_ess_X.mat
+dimension [channels x frames x cB/F/p values x number of bootstraps]. 
+
+_if tfce is selected at import, we have similar files as above but computed with tfce:_
+
+## tfce_R2
+dimension: [channels x frames]
+
+## tfce_Condition_effect_X
+dimension [channels x frames]
+
+## tfce_Interaction_effect_X
+dimension [channels x frames]
+
+## tfce_Covariate_effect_X
+dimension [channels x frames]
+
+## tfce_semi_partial_coef_X.mat
+dimension [channels x frames]. 
+
+## tfce_con_X.mat
+dimension [channels x frames].  
+
+## tfce_ess_X.mat
+dimension [channels x frames]. 
 
 In the H0 subfolder, the tfce score maps under H0 
-tfce_H0_R2: dimension [electrodes x time frames x number of bootstraps]
-tfce_H0_Condition_effect_X: dimension [electrodes x time frames x number of bootstraps]
-tfce_H0_Interaction_effect_X: dimension [electrodes x time frames x number of bootstraps]
-tfce_H0_Covariate_effect_X: dimension [electrodes x time frames x number of bootstraps]
-tfce_H0_semi_partial_coef_X.mat: dimension [electrodes x frames x number of bootstraps]. 
-tfce_H0_con_X.mat: dimension [electrodes x frames x number of bootstraps].  
-tfce_H0_ess_X.mat: dimension [electrodes x frames x number of bootstraps]. 
 
-From 2nd level analysis using mass univariate approach
+## tfce_H0_R2
+dimension [channels x frames x number of bootstraps]
 
-One sample t-test 
+## tfce_H0_Condition_effect_X
+dimension [channels x frames x number of bootstraps]
+
+## tfce_H0_Interaction_effect_X
+dimension [channels x frames x number of bootstraps]
+
+## tfce_H0_Covariate_effect_X
+dimension [channels x frames x number of bootstraps]
+
+## tfce_H0_semi_partial_coef_X.mat
+dimension [channels x frames x number of bootstraps]. 
+
+## tfce_H0_con_X.mat
+dimension [channels x frames x number of bootstraps].  
+
+## tfce_H0_ess_X.mat
+dimension [channels x frames x number of bootstraps]. 
+
+# 1st level analysis using mass univariate approach
+
+## One sample t-test 
 one_sample_ttest_parameter_X.mat: returns the trimmed mean parameter values and associated statistics (dimensions electrodes x frames x 5). The last dimension codes mean values, standard error, degrees of freedom, t and p.
 H0_one_sample_ttest_parameter_X.mat: this file constrains the T and p values obtained under H0 for each bootstrap (dimensions electrodes x frames x 2 x nboot)
 tfce_one_sample_ttest_parameter_X.mat: tfce scores of the t-test (dimensions electrodes x frames)

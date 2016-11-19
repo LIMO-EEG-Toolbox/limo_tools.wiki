@@ -147,4 +147,14 @@ tfce scores of the t-test (dimensions electrodes x frames)
 ###H0_tfce_one_sample_ttest_parameter_X.mat
 tfce scores of the –test under H0 (dimensions electrodes x frames x nboot)
 
+## Paired t-test 
+
+## Two samples t-test 
+
+## Regression analysis 
+
+## ANOVA/ANCOVA
+
+## repeated measure ANOVA
+
 

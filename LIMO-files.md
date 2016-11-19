@@ -2,7 +2,7 @@
 
 ## At import
 
-LIMO.Level`                    `= 1
+`LIMO.Level                   = 1`  
 
 LIMO.data                     = information about the data  
 LIMO.data.data_dir            = directory where to read them    

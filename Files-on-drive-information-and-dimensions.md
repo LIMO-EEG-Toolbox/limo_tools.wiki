@@ -4,7 +4,7 @@ In the subject analysis folder, the data, parameters and results are saved
 
 ## LIMO.mat
 The structure that contains all the information related to the data and the model
-see 
+see https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/LIMO-files
 
 ## Yr.mat
 the EEG single trial data reorganized to fit X, that is grouped by conditions if Cat ~=0
@@ -127,6 +127,10 @@ dimension [channels x frames x number of bootstraps].
 dimension [channels x frames x number of bootstraps]. 
 
 # 1st level analysis using mass univariate approach
+
+## LIMO.mat
+The structure that contains all the information related to the data and the model
+see https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/LIMO-files
 
 ## One sample t-test 
 one_sample_ttest_parameter_X.mat: returns the trimmed mean parameter values and associated statistics (dimensions electrodes x frames x 5). The last dimension codes mean values, standard error, degrees of freedom, t and p.

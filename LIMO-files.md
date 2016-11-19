@@ -1,9 +1,8 @@
 # 1st level analysis using mass univariate approach
 
-## at import
+## At import
 
 LIMO.Level                    = 1
-
 LIMO.data                     = information about the data
 LIMO.data.data_dir            = directory where to read them
 LIMO.data.data                = file name
@@ -34,7 +33,7 @@ LIMO.design.bootstrap         = 0/1 indicates if bootstrap should be
                                 group studies)  
 LIMO.design.tfce              = 0/1 indicates to compute TFCE or not  
 
-## creation of the design matrix
+## creation of the design matrix (limo_design_matrix.m)
 
 LIMO.design.X               = 2 dimensional matrix that describes the 
                               experiments' events
@@ -47,7 +46,7 @@ LIMO.design.nb_continuous   = scalar that returns the number of
 LIMO.design.name            = name of the design
 LIMO.design.status          = 'to do' 
 
-## after estimation
+## after estimation (limo_eeg(4) / limo_glm.m / limo_glm_boot.m)
 
 LIMO.design.weights = matrix of trial weights
 

@@ -59,3 +59,85 @@ LIMO.design.status         = 'done'
 
 
 # 2nd level analysis using mass univariate approach
+
+## One sample t-test (limo_trimci.m)
+
+Computes a one-sample t-test using 20% trimmed mean and winsorized variance. Once the data are selected the LIMO.mat contains the following information is created
+
+LIMO.dir: where data are stored
+LIMO.Level = 2;
+LIMO.data.chanlocs: channel locations for the cap
+LIMO.data.neighbouring_matrix: neighbourhood matrix
+LIMO.data.data: names of the files to read
+LIMO.data.data_dir: directories of the files to read 
+LIMO.data.sampling_rate: taken across all subjects
+LIMO.data.trim1: starting frame (the latest across subjects)
+LIMO.data.start: starting time
+LIMO.data.trim2: ending frame (the earliest across subjects)
+LIMO.data.end: ending time 
+
+## Two samples t-test (limo_yuen_ttest.m): 
+
+Computes a two-samples t-test based on 20% trimmed mean and winsorized variances across samples. Once the data are selected the LIMO.mat contains the following information is created
+
+LIMO.dir: where is the LIMO.mat and Yr
+LIMO.data.chanlocs: chanel locations from the expected electrode file
+LIMO.data.neighbouring_matrix: binary matrix of neighbourhood
+LIMO.data.data: 2 sets of cells e.g. {{1x10 cell}  {1x8 cell}} with the full name of the Betas or con files
+LIMO.data.data_dir: cells with directories of the Betas or con files
+LIMO.data.sampling_rate: should be the same across subjects
+LIMO.data.trim1: 1st data point to analyze
+LIMO.data.start: 1st data point to analyze in sec
+LIMO.data.trim2: last data point to analyze
+LIMO.data.end: last data point to analyze in sec
+LIMO.design.bootstrap: nb of bootstrap to perform (0 if none)
+LIMO.design.tfce: 0 or 1
+LIMO.design.name: 'one 'two samples t-test all electrodes'
+LIMO.design.electrode: [] (or 1value or set of values for optimized electrode analysis)
+LIMO.design.X: []
+LIMO.Level = 2;
+
+## Paired t-test (limo_yuend_ttest.m): 
+
+Computes a paired-samples t-test using 20% trimmed mean and winsorized variance. Once the data are selected the LIMO.mat contains the following information is created
+
+LIMO.dir: where is the LIMO.mat and Yr
+LIMO.data.chanlocs: chanel locations from the expected electrode file
+LIMO.data.neighbouring_matrix: binary matrix of neighbourhood
+LIMO.data.data: cells with the full name of the Betas or con files
+LIMO.data.data_dir: cells with directories of the Betas or con files
+LIMO.data.sampling_rate: should be the same across subjects
+LIMO.data.trim1: 1st data point to analyze
+LIMO.data.start: 1st data point to analyze in sec
+LIMO.data.trim2: last data point to analyze
+LIMO.data.end: last data point to analyze in sec
+LIMO.design.bootstrap: nb of bootstrap to perform (0 if none)
+LIMO.design.tfce: 0 or 1
+LIMO.design.name: 'paired t-test all electrodes'
+LIMO.design.electrode: [] (or 1value or set of values for optimized electrode analysis)
+LIMO.design.X: []
+LIMO.Level = 2;
+
+## Regression, ANOVA and ANCOVA analyzes (limo_glm1.m): 
+
+This is the same information as for 1st level analysis.
+
+## Repeated measure ANOVA (limo_rep_anova.m): 
+
+Once the selection is done a LIMO.mat file is created with the following information
+LIMO.dir: where is the LIMO.mat and Yr
+LIMO.data.chanlocs: chanel locations from the expected electrode file
+LIMO.data.neighbouring_matrix: binary matrix of neighbourhood
+LIMO.data.data: cells with the full name of the Betas or con files
+LIMO.data.data_dir: cells with directories of the Betas or con files
+LIMO.data.sampling_rate: should be the same across subjects
+LIMO.data.trim1: 1st data point to analyze
+LIMO.data.start: 1st data point to analyze in sec
+LIMO.data.trim2: last data point to analyze
+LIMO.data.end: last data point to analyze in sec
+LIMO.design.bootstrap: nb of bootstrap to perform (0 if none)
+LIMO.design.tfce: 0 or 1
+LIMO.design.name: ' Repeated measures ANOVA all electrodes'
+LIMO.design.electrode: [] (or 1value or set of values for optimized electrode analysis)
+LIMO.design.X: []
+LIMO.Level = 2;

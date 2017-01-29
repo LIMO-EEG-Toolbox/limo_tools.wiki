@@ -1,4 +1,4 @@
-By default, several functions in the LIMO toolbox attempt to execute loop iterations across parallel clusters of workers. This is achieved through the use of 'parfor' loops in combination with PSOM software. Functions that utilise 'parfor' loops include 'limo_batch' and 'limo_random_effect'(and many more).
+By default, several functions in the LIMO toolbox attempt to execute loop iterations across parallel clusters of workers. This is achieved through the use of 'parfor' loops in combination with PSOM software. Functions that utilise 'parfor' loops include 'limo_batch' and 'limo_random_effect' (and many more).
 
 However, upon running any LIMO function which utilises 'parfor' loops, you may encounter an error message along the lines of the following:
 

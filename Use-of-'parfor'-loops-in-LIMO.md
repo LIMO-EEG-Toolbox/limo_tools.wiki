@@ -8,7 +8,7 @@ However, upon running any LIMO function which utilises 'parfor' loops, you may e
 >for the parfor loop that is trying to execute on the worker could not be
 >found  
  
-This error occurs because the LIMO functions called within the loop are not on the path of any of the workers on the parallel pool (which is automatically opened by executing 'parfor'). This problem can be solved by opening up a parallel pool (by calling 'parpool') and adding the LIMO toolbox (or the folder containing LIMO) to the path of each worker prior to executing the function requiring parallel processing (or prior to opening the limo_eeg GUI). For instance, the following code should achieve this:
+This error occurs because the LIMO functions called within the loop are not on the path of any of the workers on the parallel pool (which is automatically opened by executing 'parfor'). This problem can be solved by opening up a parallel pool (by calling 'parpool') and adding the LIMO toolbox (or the folder containing LIMO) to the path of each worker prior to executing the function requiring parallel processing (or prior to opening the limo_eeg GUI). For instance, the following code should achieve this if you specify the path to the folder which contains LIMO:
 
 `parpool; addAttachedFiles(gcp,'C:\Program Files\MATLAB\R2016a\toolbox\eeglab_current\eeglab13_5_4b\');`
 

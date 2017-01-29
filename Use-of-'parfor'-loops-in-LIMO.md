@@ -10,10 +10,10 @@ However, upon running any LIMO function which utilises 'parfor' loops, you may e
  
 This error occurs because the LIMO functions required to carry out the computations are not on the path of any of the workers on the parallel pool (which is automatically opened by executing 'parfor'). This problem can be solved by opening up a parallel pool (by calling 'parpool') and adding the LIMO toolbox (or the folder containing LIMO) to the path of each worker prior to executing the function requiring parallel processing (or prior to opening the limo_eeg GUI). For instance, the following code should achieve this:
 
-`parpool;`
-`addAttachedFiles(gcp,'C:\Program Files\MATLAB\R2016a\toolbox\eeglab_current\eeglab13_5_4b\');`
+`parpool;
+addAttachedFiles(gcp,'C:\Program Files\MATLAB\R2016a\toolbox\eeglab_current\eeglab13_5_4b\');`
 
-Alternatively, you could add the 2nd line of the above code to the final line of the parpool.m code itself, in which case the chosen folder will be automatically added to the paths of all workers every time 'parpool' is called by any function. 
+Alternatively, you could add the 2nd line of the above code to the final line of the parpool.m script itself, in which case the chosen folder will be automatically added to the paths of all workers every time 'parpool' is called by any function. 
 
 
 

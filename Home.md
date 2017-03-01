@@ -1,11 +1,24 @@
-Welcome to the limo_eeg wiki! this is still early days, but I'm writing down what to do as people ask me questions so that everybody can learn how to do things with LIMO EEG
+# What is limo_eeg ?  
 
-Information on files and LIMO structure can be found on the '[information and dimensions about files on drive](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/information-and-dimensions-about-files-on-drive)' and '[LIMO files] (https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/LIMO-files)' pages.
+LIMO EEG is a free open source and open development toolbox for the statistical analysis of EEG data. It works under Matlab and seats on top of /is integrated with [EEGLAB](https://sccn.ucsd.edu/eeglab/)  
 
-# Basic stats
+## quick overview  
 
-The LIMO Random effect interface has a basic stats section allowing to compute summary statistics (mean, weighted mean, median, mid-decile Harell-Davis) with the associated 95% high density interval (equivalent to a 95% confidence interval but computed using a Bayesian Bootstrap, meaning it gives you the probability coverage of the summary statistics).
---> see https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/Plotting-conditions
+LIMO EEG is based on a hierarchical linear model (a la [SPM](http://www.fil.ion.ucl.ac.uk/spm/)).   
 
-In addition, whenever you observed an effect, at some point you will likely want to contrast 2 time course or spectra, and best is to also show that difference (with 95% high density interval)
---> see https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/Plotting-differences
+The 1st level, consist in modelling all trials for each subject. THis way we can derive parameter estimates for any effects. Not just the traditional categorical variables (e.g. 2*2 = 4 conditions) but also all sort of continuous variables - either controlled experimentally or measured as noise covariates.  
+
+
+The 2nd level analysis simply takes those parameter estimates and perform robust statistics of them. The point of [robust statistics](https://en.wikipedia.org/wiki/Robust_statistics) is that if data are normal, it's the same as the usual stats if not, it handles outliers and is more powerful.  
+
+
+## using the wiki  
+
+this is still early days, but we are writing down what to do as people ask  questions so that everybody can learn how to do things with LIMO EEG  
+
+1st level analyses (_to do next_)  
+
+[Basic Stats](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/Basic-Stats)  
+
+Information on files and LIMO structure can be found on the '[information and dimensions about files on drive](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/information-and-dimensions-about-files-on-drive)' and '[LIMO files] (https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/LIMO-files)' pages.  
+

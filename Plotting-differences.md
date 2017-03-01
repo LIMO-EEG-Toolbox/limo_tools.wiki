@@ -1,6 +1,8 @@
 # Random Effect - Basic Stats - Make a plot a difference
 
-While it is important to show the data by [plotting conditions](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/Plotting-conditions), it is also important to show differences between conditions and/or groups. Here I explain how to create such difference between two conditions. If you have multiple conditions, you have to show relevant ones. For instance, for 3 conditions, and all comparisons matter, then you want to show (1 vs 2), (1 vs 3) and (2 vs 3).
+While it is important to show the data by [plotting conditions](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/Plotting-conditions), it is also important to show differences between conditions and/or groups. Here I explain how to create such difference between two conditions. If you have multiple conditions, you have to show relevant ones. For instance, for 3 conditions, and all comparisons matter, then you want to show (1 vs 2), (1 vs 3) and (2 vs 3).  
+
+![](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/help/course_difference.jpg)
 
 ## What are the CI?
 

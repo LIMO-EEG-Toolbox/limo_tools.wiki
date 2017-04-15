@@ -2,6 +2,10 @@
 
 LIMO EEG is a free open source and open development toolbox for the statistical analysis of EEG data. It works under Matlab and seats on top of /is integrated with [EEGLAB](https://sccn.ucsd.edu/eeglab/)  
 
+The stable version 1.5, being more or less what was described in the toolbox article is now archived and can be cited using the DOI as: LIMO Team; Pernet, Cyril; Rousselet, Guillaume; Gaspar, Carl; Chauveau, Nicolas. (2016). LIMO EEG v1.5, University of Edinburgh, Centre for Clinical Brain Sciences.http://dx.doi.org/10.7488/ds/1557
+ 
+The LIMO EEG dataset (preprocessed data) can also be found on DataShare - please cite those data as: Guillaume, Rousselet. (2016). LIMO EEG Dataset, University of Edinburgh, Centre for Clinical Brain Sciences. http://dx.doi.org/10.7488/ds/1556
+
 ## Using the wiki  
 
 There are plenty of documentation in the help folder but ideally everything should be in the wiki for easy updating. Feel free to let us know what you want to see here. If you are a user, and found the tool useful for your research, we would be grateful for contribution to the wiki. You can also check our open contribution page, if you want to get involved in programming. 

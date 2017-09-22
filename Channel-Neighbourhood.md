@@ -1,0 +1,41 @@
+# What is this?
+
+To compute clusters in space, one needs to know the spatial relationship between channels. While in MRI it is obvious which voxels are neighbours with which, in MEEG it is less obvious which channels should be considered neighbours. With a dense array (say 256 electrodes), you may want to associate more channels together than with a sparse array (32 electrodes). 
+
+LIMO EEG, therefore, is using a neighbourhood matrix (a binary matrix that state which channel go together) to sum/integrate values of declared neighbours - reusing here function made in [fieldtrip](http://www.fieldtriptoolbox.org/development/neighbourtemplates)  
+
+# What names and variables?
+
+expected_chanlocs (also called neighbours in fieldtrip and internally)
+
+This file is created on your drive when using the EEGLAB study structure and calling LIMO EEG or building neighbourhood matrix using the LIMO EEG interface (limo eeg --> limo tools --> create or edit an expected chanloc file).
+
+When you load this file, it itself contains 2 variables: expected_chanlocs and channeighbstructmat. 
+
+## expected_chanlocs 
+
+This is a structure which lists each channel, and fr each channel gives the location, name, etc
+
+## channeighbstructmat
+
+This is the binary matrix (1 and 0) use for the clustering.
+
+# How do I make those?
+
+## For each subject
+
+[expected_chanlocs, channeighbstructmat] = [limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)('my_merged_subject_data.set')
+
+If you want to perform single subject analyses, you will need to bootstrap the data and possibly using spatial-temporal clustering or TFCE. In those cases, you need to define the subject-specific neighbourhood matrix. This is specific to each subject because more often than not, some channels are 'bad'  and these differ for each subject. The result is (or should be) stored in the subject LIMO.mat file.
+
+_usage: cd(mysubject); load LIMO; [~,LIMO.data.neighbouring_matrix]=[limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)('my_merged_subject_data.set'); save LIMO LIMO;_
+
+_low level function_
+[neighbours,channeighbstructmat] = [limo_get_channeighbstructmat](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_get_channeighbstructmat.m)(EEG,neighbourdist)
+
+## For the group level analysis
+
+[expected_chanlocs, channeighbstructmat] = [limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)('my_merged_subject_data.set')
+
+For group-level analysis, we need to define a minimal dataset of electrodes. The [limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m) function allows creating this minimal cap (hardcoded with a minimum of 3 subjects line 35) by loading all '.sets' from a study. Note that the function itself only creates those variables that still need to be saved on the drive. 
+

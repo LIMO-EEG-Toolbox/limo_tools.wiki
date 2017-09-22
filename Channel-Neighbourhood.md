@@ -43,3 +43,6 @@ For group-level analysis, we need to define a minimal dataset of electrodes. The
 ### usage:
 [expected_chanlocs, channeighbstructmat] = [limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)('my_list_of_subjects_LIMO_files.txt')
 save('my_gp_level_chanlocs.mat','expected_chanlocs','channeighbstructmat')
+
+### known issue with windows 8
+somehow win8 and matlab interact in a strange way, and editing the neighbourhood marix fails when clicking outside the window to finish to edit ?? 

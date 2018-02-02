@@ -136,25 +136,106 @@ see https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/LIMO-files
 
 ## One sample t-test 
 ### one_sample_ttest_parameter_X.mat
-returns the trimmed mean parameter values and associated statistics (dimensions electrodes x frames x 5). The last dimension codes mean values, standard error, degrees of freedom, t and p.  
+Returns the trimmed mean parameter values and associated statistics.
+Dimensions: [electrodes x frames x 5]. The last dimension codes mean values, standard error, degrees of freedom, t and p.  
 
 ### H0_one_sample_ttest_parameter_X.mat
-this file constrains the T and p values obtained under H0 for each bootstrap (dimensions electrodes x frames x 2 x nboot)  
+This file contains the T and p values obtained under H0 for each bootstrap.
+Dimensions: [ electrodes x frames x 2 x number of bootstraps]
 
 ### tfce_one_sample_ttest_parameter_X.mat
-tfce scores of the t-test (dimensions electrodes x frames)
+tfce scores of the t-test.
+Dimensions: [ electrodes x frames]
 
-###H0_tfce_one_sample_ttest_parameter_X.mat
-tfce scores of the –test under H0 (dimensions electrodes x frames x nboot)
+### H0_tfce_one_sample_ttest_parameter_X.mat
+tfce scores of the t–test under H0.
+Dimensions: [electrodes x frames x number of bootstraps]
+
 
 ## Paired t-test 
+### paired_samples_ttest_parameter_X.mat
+Dimensions: [electrodes x frames x 5]. The last dimension codes mean values, standard error, degrees of freedom, t and p.  
+
+### H0_paired_samples_ttest_parameter_X.mat
+This file contains the T and p values obtained under H0 for each bootstrap.
+Dimensions: [electrodes x frames x 2 x number of bootstraps]
+
+### tfce_paired_samples_ttest_paramater_X.mat
+tfce scores of the t-test.
+Dimensions: [ electrodes x frames]
+
+
+### H0_tfce_paired_samples_ttest_parameter_X.mat
+tfce scores of the t–test under H0.
+Dimensions: [electrodes x frames x number of bootstraps]
 
 ## Two samples t-test 
 
+### two_samples_ttest_parameter_X.mat
+Dimensions: [electrodes x frames x 5]. The last dimension codes mean values, standard error, degrees of freedom, t and p.  
+
+### H0_two_samples_ttest_parameter_X.mat
+This file contains the T and p values obtained under H0 for each bootstrap.
+Dimensions: [electrodes x frames x 2 x number of bootstraps]
+
+### tfce_two_samples_ttest_parameter_X.mat
+
+tfce scores of the t-test.
+Dimensions: [ electrodes x frames]
+
+### H0_tfce_two_samples_ttest_parameter_X.mat
+tfce scores of the t–test under H0.
+Dimensions: [electrodes x frames x number of bootstraps]
+
+
 ## Regression analysis 
+
+### R2.mat
+The model fit statistic, i.e. percentage of variance explained.
+Dimensions: [electrodes x frames x R2/F/p values]
+
+### H0_R2.mat
+Dimensions: [electrodes x frames x R2/F/p values x number of bootstraps]
+
+### Covariate_effect_X.mat
+Refers to the effect of a continuous regressor.
+Dimensions: [electrodes x frames x F/p values).
+
+### H0_Covariate_effect_X.mat
+Dimensions: [electrodes x frames x F/p values x number of bootstraps]
+
 
 ## ANOVA/ANCOVA
 
+### Condition_effect_X.mat
+refers to a factor effect in categorical designs
+dimension [channels x frames x F/p values)
+
+### H0_Condition_effect_X.mat
+dimension [channels x frames x F/p values x number of bootstraps]
+
+### Covariate_effect_X.mat
+refers to the effect of a continuous regressor
+dimension [channels x frames x F/p values).
+
+### H0_Covariate_effect_X.mat
+dimension [channels x frames x F/p values x number of bootstraps]
+
+
 ## repeated measure ANOVA
 
+### Rep_ANOVA_Factor_X.mat
+Dimensions: [electrodes x frames x F/p values]
 
+### Rep_ANOVA_Gp_effect.mat
+Dimensions: [electrodes, frames, F/p values]
+
+### Rep_ANOVA_Interaction_gp_Factor_X.mat
+Dimensions: [electrodes x frames x F/p values]
+
+### H0_XXX same as above including number of bootstraps as last dimension
+e.g., H0_Rep_ANOVA_Factor_X.mat
+Dimensions: [electrodes x frames x F/ p values x number of bootstraps]
+
+### tfce_Rep_ANOVA_XXX 
+### tfce_H0_Rep_ANOVA_XXX

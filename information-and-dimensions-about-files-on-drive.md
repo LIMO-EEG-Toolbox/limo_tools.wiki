@@ -135,60 +135,69 @@ The structure that contains all the information related to the data and the mode
 see https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/LIMO-files
 
 ## One sample t-test 
+### Yr.mat
+The data used for the analysis.
+
 ### one_sample_ttest_parameter_X.mat
 Returns the trimmed mean parameter values and associated statistics.
 Dimensions: [electrodes x frames x 5]. The last dimension codes mean values, standard error, degrees of freedom, t and p.  
 
 ### H0_one_sample_ttest_parameter_X.mat
 This file contains the T and p values obtained under H0 for each bootstrap.
-Dimensions: [ electrodes x frames x 2 x number of bootstraps]
+Dimensions: [electrodes x frames x 2 x number of bootstraps]
 
 ### tfce_one_sample_ttest_parameter_X.mat
 tfce scores of the t-test.
-Dimensions: [ electrodes x frames]
+Dimensions: [electrodes x frames]
 
 ### H0_tfce_one_sample_ttest_parameter_X.mat
 tfce scores of the t–test under H0.
 Dimensions: [electrodes x frames x number of bootstraps]
 
-
-## Paired t-test 
-### paired_samples_ttest_parameter_X.mat
-Dimensions: [electrodes x frames x 5]. The last dimension codes mean values, standard error, degrees of freedom, t and p.  
-
-### H0_paired_samples_ttest_parameter_X.mat
-This file contains the T and p values obtained under H0 for each bootstrap.
-Dimensions: [electrodes x frames x 2 x number of bootstraps]
-
-### tfce_paired_samples_ttest_paramater_X.mat
-tfce scores of the t-test.
-Dimensions: [ electrodes x frames]
-
-
-### H0_tfce_paired_samples_ttest_parameter_X.mat
-tfce scores of the t–test under H0.
-Dimensions: [electrodes x frames x number of bootstraps]
-
 ## Two samples t-test 
+### Yr1.mat and Yr2.mat
+This is the data for each group. Dimensions: [electrodes x frames x nb subjects in group]
 
 ### two_samples_ttest_parameter_X.mat
-Dimensions: [electrodes x frames x 5]. The last dimension codes mean values, standard error, degrees of freedom, t and p.  
+Returns the parameter values and associated statistics.
+Dimensions: [electrodes x frames x 5]. The last dimension codes for trimmed mean differences, standard error, degrees of freedom, t and p.  
 
 ### H0_two_samples_ttest_parameter_X.mat
-This file contains the T and p values obtained under H0 for each bootstrap.
-Dimensions: [electrodes x frames x 2 x number of bootstraps]
+This file contains the trimmed mean differences, t and p values obtained under H0 for each bootstrap.
+Dimensions: [electrodes x frames x 3 x number of bootstraps]
 
 ### tfce_two_samples_ttest_parameter_X.mat
-
 tfce scores of the t-test.
-Dimensions: [ electrodes x frames]
+Dimensions: [electrodes x frames]
 
 ### H0_tfce_two_samples_ttest_parameter_X.mat
 tfce scores of the t–test under H0.
 Dimensions: [electrodes x frames x number of bootstraps]
 
 
+## Paired t-test 
+### Yr1.mat and Yr2.mat
+This is the data for each parameter. Dimensions: [electrodes x frames x subjects]
+
+### paired_samples_ttest_parameter_X.mat
+Returns the parameter values and associated statistics. 
+Dimensions: [electrodes x frames x 5]. The last dimension codes for trimmed mean difference, df, standard error, t and p. 
+
+### H0_paired_samples_ttest_parameter_X.mat
+This file contains the trimmed mean differences, T and p values obtained under H0 for each bootstrap.
+Dimensions: [electrodes x frames x 3 x number of bootstraps]
+
+### tfce_paired_samples_ttest_paramater_X.mat
+tfce scores of the t-test.
+Dimensions: [electrodes x frames]
+
+
+### H0_tfce_paired_samples_ttest_parameter_X.mat
+tfce scores of the t–test under H0.
+Dimensions: [electrodes x frames x number of bootstraps]
+
 ## Regression analysis 
+Same as for 1st level.
 
 ### R2.mat
 The model fit statistic, i.e. percentage of variance explained.
@@ -206,6 +215,7 @@ Dimensions: [electrodes x frames x F/p values x number of bootstraps]
 
 
 ## ANOVA/ANCOVA
+Same as for 1st level. 
 
 ### Condition_effect_X.mat
 refers to a factor effect in categorical designs
@@ -223,6 +233,8 @@ dimension [channels x frames x F/p values x number of bootstraps]
 
 
 ## repeated measure ANOVA
+### Yr.mat
+Dimensions: [electrodes x frames x subjects x rep measures]
 
 ### Rep_ANOVA_Factor_X.mat
 Dimensions: [electrodes x frames x F/p values]

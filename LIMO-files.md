@@ -110,7 +110,7 @@ _LIMO.design.name_      =  'paired t-test all electrodes'
 _LIMO.design.electrode_ =  [] (or 1value or set of values for optimized electrode analysis)  
 _LIMO.design.X_         =  []  
 
-## Regression, ANOVA and ANCOVA analyzes (limo_glm1.m): 
+## Regression, ANOVA and ANCOVA analyzes (limo_glm.m): 
 
 This is the same information as for 1st level analysis except that:  
 _LIMO.Level_ = 2    

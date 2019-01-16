@@ -19,7 +19,7 @@ _LIMO.design_                   = information about the design
 _LIMO.design.fullfactorial_     = 0/1 specify if interaction should be included  
 _LIMO.design.zscore_            = 0/1 zscoring of continuous regressors  
 _LIMO.design.method_            = 'OLS',’WLS’ or ‘IRLS’ by default we use a weighted least squares approach but ordinary least squares are useful if you don't have enough frames relative to the total number of trials. Iterative reweighted least squares (different weights per frames) can also be used  
-_LIMO.design.type_of_analysis  = ‘Mass-univariate’ 
+_LIMO.design.type_of_analysis_  = ‘Mass-univariate’ 
 _LIMO.design.bootstrap_         = 0/1 indicates if bootstrap should be performed or not (by default 0 for group studies)  
 _LIMO.design.tfce_              = 0/1 indicates to compute TFCE or not  
 
@@ -119,7 +119,7 @@ _LIMO.Level_ = 2
 
 Once the selection is done a LIMO.mat file is created with the following information
 
-_LIMO.dir: where is the LIMO.mat and Yr  
+_LIMO.dir_: where is the LIMO.mat and Yr  
 
 _LIMO.Level_ = 2  
 

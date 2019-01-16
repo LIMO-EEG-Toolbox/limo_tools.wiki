@@ -23,6 +23,8 @@ _LIMO.design.type_of_analysis_  = ‘Mass-univariate’
 _LIMO.design.bootstrap_         = 0/1 indicates if bootstrap should be performed or not (by default 0 for group studies)  
 _LIMO.design.tfce_              = 0/1 indicates to compute TFCE or not  
 
+_LIMO.Analysis_                 = Time / Frequency / Time-Frequency  
+
 ## creation of the design matrix (limo_design_matrix.m)
 
 _LIMO.design.X_               = 2 dimensional matrix that describes the experiments' events  

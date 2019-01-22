@@ -11,6 +11,10 @@ _How many independent groups?_: here 1 (we have 1 group)
 _Enter repeated factors_: here 3 (we indicate 1 factor of 3 levels)
 _con or beta_: for this data we use con
 
+## Results
+
+Rep_ANOVA_Factor_1.mat contains all the F and p values. This can be seen using the image all result button.
+
 # Two factors
 
 For this dataset, the true design is 2 factors: familiarity and repetition
@@ -23,6 +27,10 @@ _Enter repeated factors_: here [3 3] (we indicate 2 factors, each with 3 levels)
 _con or betas_: for this data we use betas
 
 when selection Betas, it will ask which one to use, making reference to the 1st level design matrix (ie which condition is which and in which order, you got to know that - EEGLAB study design also have this info on display).
+
+## Results
+
+Rep_ANOVA_Factor_1.mat is the familiarity effect, Rep_ANOVA_Factor_2.mat is the repetition effect and Rep_ANOVA_Factor_3.mat is the interaction. This information is availbale in LIMO.design.effects.
 
 # More factors
 

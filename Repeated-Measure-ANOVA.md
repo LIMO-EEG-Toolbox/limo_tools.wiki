@@ -6,11 +6,25 @@ Let's do a simple 1 factor design, comparing famous, unfamiliar, and scrambled f
 
 ## Making the design
 
+the GUI asks a series of questions
+_How many independent groups?_: here 1 (we have 1 group)
+_Enter repeated factors_: here 3 (we indicate 1 factor of 3 levels)
+_con or beta_: for this data we use con
+
 # Two factors
 
-Making the design
+For this dataset, the true design is 2 factors: familiarity and repetition
+
+## Making the design
+
+the GUI asks a series of questions
+_How many independent groups?_: here 1 (we have 1 group)
+_Enter repeated factors_: here [3 3] (we indicate 2 factors, each with 3 levels)
+_con or beta_: for this data we use beta
 
 # More factors
+
+
 
 # A note on computations and the design matrix
 

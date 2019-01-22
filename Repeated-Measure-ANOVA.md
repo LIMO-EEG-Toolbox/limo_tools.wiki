@@ -20,11 +20,13 @@ For this dataset, the true design is 2 factors: familiarity and repetition
 the GUI asks a series of questions
 _How many independent groups?_: here 1 (we have 1 group)
 _Enter repeated factors_: here [3 3] (we indicate 2 factors, each with 3 levels)
-_con or beta_: for this data we use beta
+_con or betas_: for this data we use betas
+
+when selection Betas, it will ask which one to use, making reference to the 1st level design matrix (ie which condition is which and in which order, you got to know that - EEGLAB study design also have this info on display).
 
 # More factors
 
-
+The only limit to the number of factors is your number of subjects, as long as you have more subjects than the total number of cells (product of factor levels) then LIMOEEG can compute it.
 
 # A note on computations and the design matrix
 
@@ -39,4 +41,5 @@ The design matrix shows only the total number of cells, ie a design with 6 measu
 
 # Group * repeated measures
 
+If you have more than one group, all of the above applies. LIMOEEG will also compute the group effect and all the interaction group by factors.
 

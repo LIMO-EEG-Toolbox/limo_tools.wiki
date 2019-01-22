@@ -1,0 +1,28 @@
+The example taken is from [Wakeman and Henson (2015)](https://www.nature.com/articles/sdata20151) - these are the data we process during the EEGLAB workshop. In short, it's a 3*3 design for famous, unfamiliar, scrambled faces (factor 1) seen the 1st time, or repeated immediately or later (2nd factor). 
+
+# One factor
+
+Let's do a simple 1 factor design, comparing famous, unfamiliar, and scrambled faces. At the 1st level, we created contrasts pooling repetition levels (either via the LIMOEEG batch or EEGLAB study design). 
+
+## Making the design
+
+# Two factors
+
+Making the design
+
+# More factors
+
+# A note on computations and the design matrix
+
+## The statistical test
+The ANOVA uses a Hotelling T procedure. This is inherently a multivariate procedure since we have multiple observations (Y). The advantage of this procedure is that is accounts for the covariance between measures and thus does not need adjustment for sphericity.
+
+## Computations
+When there are more than 2 measures, there is no need to test all combinations. For instance, a factor with 3 levels A, B, C can be tested with a contrast F [1 -1 0; 1 0 -1]. This means that while this is useful to do an 'image all' in the results to see where there is an effect, the plots are pretty useless (you can still do it though). The best is to use LIMOEEG to use the 'basic stats': make a central tendency (e.g. mean of betas/con) per condition and visualize them to show the results, along with the data (e.g. mean of data).
+
+## The design matrix
+The design matrix shows only the total number of cells, ie a design with 6 measures or the 2*3 look exactly the same. This is because the data are organized in cells and pooled according to the factors.
+
+# Group * repeated measures
+
+

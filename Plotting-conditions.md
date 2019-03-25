@@ -38,6 +38,11 @@ You should have a text file listing all the beta files (this is created automati
 
 By iteratively asking you to select files, you can compare conditions (e.g. mean beta values condition 1 and 2), summary stats (e.g. mean vs. trimmed mean) or channels (left vs right channels).
 
+### What to plot for my group level analysis
+
+_from 1st level OLS_: mean within subjects, trimmed mean between subjects (mean for repeated measures until we have a good robust solution)
+_from 1st level WLS_: weighted mean within subjects, trimmed mean between subjects (mean for repeated measures until we have a good robust solution)
+
 ### What is saved on the drive?
 
 _(myname)_(stat)_of_Betas.mat -- this file is a structure called Data.  

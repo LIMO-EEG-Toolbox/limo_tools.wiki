@@ -16,7 +16,7 @@ Random effect analyses are performed on betas values and therefore, if you want 
 
 You should have a text file listing all the beta files (this is created automatically if you use the LIMO Batch). The alternative is to select manually all files one by one, which is not recommended.  
 
-> such text file looks like this  
+_such text file looks like this_  
 > E:\My_Documents\MATLAB\limo_eeg_to_do\Continuous_design\S1\GLM_WLS_Time_Channels\Betas.mat  
 > E:\My_Documents\MATLAB\limo_eeg_to_do\Continuous_design\S2\GLM_WLS_Time_Channels\Betas.mat  
 > E:\My_Documents\MATLAB\limo_eeg_to_do\Continuous_design\S3\GLM_WLS_Time_Channels\Betas.mat  
@@ -40,7 +40,7 @@ By iteratively asking you to select files, you can compare conditions (e.g. mean
 
 ### What to plot for my group level analysis
 
-_from 1st level OLS_: mean within subjects, trimmed mean between subjects (mean for repeated measures until we have a good robust solution)
+_from 1st level OLS_: mean within subjects, trimmed mean between subjects (mean for repeated measures until we have a good robust solution)  
 _from 1st level WLS_: weighted mean within subjects, trimmed mean between subjects (mean for repeated measures until we have a good robust solution)
 
 ### What is saved on the drive?

@@ -47,6 +47,6 @@ save('my_gp_level_chanlocs.mat','expected_chanlocs','channeighbstructmat')
 ### known issue with windows 8
 somehow win8 and matlab interact in a strange way, and editing the neighbourhood marix fails when clicking outside the window to finish to edit ?? 
 
-### edit the resulting matrix
+# Edit the resulting matrix
 
 you can edit this matrix using LIMO Tools see [Editing-group-level-neighbourhood-matrix](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/Editing-group-level-neighbourhood-matrix)

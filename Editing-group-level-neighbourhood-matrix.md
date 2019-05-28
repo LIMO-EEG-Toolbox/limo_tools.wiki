@@ -11,5 +11,7 @@ The distance selected reflects which channels should be pooled together, and unl
 LIMO tools --> 'Create or edit an expected chanloc file'
 Two figures pop out, one showing the channel locations and the other the neighbourhood matrix (in white, this indicates what goes together). Simply click the channel pairs you want to edit (add or remove). Note this is a symmetric matrix and thus, whichever part you edit, it's symmetric value gets edited too automatically.
 
-Simply right click or click outside the matrix (on the figure) to exist. A 'edited_filename.mat' file is created.
+![](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/help/chanloc_edits.jpg)
+
+Simply right-click or click outside the matrix (on the figure) to exist. A 'edited_filename.mat' file is created.
 

@@ -1,4 +1,4 @@
-# What is limo_neeg ?  
+# What is limo_meeg ?  
 
 LIMO EEG is a free open source and open development toolbox for the statistical analysis of EEG data. It works under Matlab and seats on top of /is integrated with [EEGLAB](https://sccn.ucsd.edu/eeglab/)  
 

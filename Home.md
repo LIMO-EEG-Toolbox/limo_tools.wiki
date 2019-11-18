@@ -2,7 +2,7 @@
 
 LIMO MEEG is a free open source and open development toolbox for the statistical analysis of MEEG data. It works under Matlab and reuses / is integrated with [EEGLAB](https://sccn.ucsd.edu/eeglab/). 
 
-The stable version 1.5, being more or less what was described in the toolbox article is now archived and can be cited using the DOI as: LIMO Team; Pernet, Cyril; Rousselet, Guillaume; Gaspar, Carl; Chauveau, Nicolas. (2016). LIMO EEG v1.5, University of Edinburgh, Centre for Clinical Brain Sciences.http://dx.doi.org/10.7488/ds/1557
+The stable version 1.5, being more or less what was described in the toolbox article. It is now archived and can be cited using the DOI as: LIMO Team; Pernet, Cyril; Rousselet, Guillaume; Gaspar, Carl; Chauveau, Nicolas. (2016). LIMO EEG v1.5, University of Edinburgh, Centre for Clinical Brain Sciences.http://dx.doi.org/10.7488/ds/1557
  
 The LIMO dataset (preprocessed data) can also be found on DataShare - please cite those data as: Guillaume, Rousselet. (2016). LIMO EEG Dataset, University of Edinburgh, Centre for Clinical Brain Sciences. http://dx.doi.org/10.7488/ds/1556
 

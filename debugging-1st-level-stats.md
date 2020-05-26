@@ -31,7 +31,9 @@ One advantage of pipelines is that it re-runs the analysis only from where it fa
 `opt.path_logs            = 'path to my subjects log';`  
 `psom_gb_vars` 
 
-2nd call the pson_run_pipeline command for that subject
+2nd delete the faulty subject's LIMO folder/files (if it contains a LIMO.mat that will mess-up the import)  
+
+3rd call the pson_run_pipeline command for that subject
 `psom_run_pipeline(pipeline(subject),opt)`
 
 ## run part of the pipeline

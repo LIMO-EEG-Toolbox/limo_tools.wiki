@@ -20,6 +20,7 @@ One advantage of pipelines is that it re-runs the analysis only from where it fa
 `pipeline.import` contains the command, the file to read and events for the design  
 `pipeline.design` contains the command and   
 `pipeline.glm`
+`pipeline.n_contrast`  
 
 ## re-run the whole pipeline   
 1st, reset the pipeline options (for instance same as in limo)batch)  

@@ -44,6 +44,12 @@ For group-level analysis, we need to define a minimal dataset of electrodes. The
 [expected_chanlocs, channeighbstructmat] = [limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)('my_list_of_subjects_LIMO_files.txt')
 save('my_gp_level_chanlocs.mat','expected_chanlocs','channeighbstructmat')
 
+### alternatives
+EEGLAB STUDY to LIMO also generates such matrix using the following command line
+[~,~,neighbors] = std_prepare_neighbors(STUDY, ALLEEG, 'force', 'on');
+
+*Templates* are available from [FieldTrip](http://www.fieldtriptoolbox.org/template/neighbours/) 
+
 ### known issue with windows 8
 somehow win8 and matlab interact in a strange way, and editing the neighbourhood marix fails when clicking outside the window to finish to edit ?? 
 

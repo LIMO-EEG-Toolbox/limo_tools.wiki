@@ -22,36 +22,41 @@ This is the binary matrix (1 and 0) use for the clustering.
 
 # How do I make those?
 
+There is a single function for both subject and group analyses: [limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)
+
 ## For each subject
 
-[expected_chanlocs, channeighbstructmat] = [limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)('my_merged_subject_data.set')
+`[expected_chanlocs, channeighbstructmat] = limo_expected_chanlocs('my_merged_subject_data.set')`
 
 If you want to perform single subject analyses, you will need to bootstrap the data and possibly using spatial-temporal clustering or TFCE. In those cases, you need to define the subject-specific neighbourhood matrix. This is specific to each subject because more often than not, some channels are 'bad'  and these differ for each subject. The result is (or should be) stored in the subject [LIMO.mat file](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/LIMO-files).
 
 _low level function_
-[neighbours,channeighbstructmat] = [limo_get_channeighbstructmat](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_get_channeighbstructmat.m)(EEG,neighbourdist)
+`[neighbours,channeighbstructmat] = limo_get_channeighbstructmat(EEG,neighbourdist)`
 
-### usage: 
-_cd(mysubject); load LIMO; [~,LIMO.data.neighbouring_matrix]=[limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)('my_merged_subject_data.set'); save LIMO LIMO;_
+### Usage: 
+_cd(mysubject);  
+load LIMO;  
+[~,LIMO.data.neighbouring_matrix]=[limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)('my_merged_subject_data.set');  
+save LIMO LIMO;_
 
 ## For the group level analysis
 
-[expected_chanlocs, channeighbstructmat] = [limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)('my_list_of_subjects_LIMO_files.txt')
+`[expected_chanlocs, channeighbstructmat] = limo_expected_chanlocs('my_list_of_subjects_LIMO_files.txt')`
+
+alternatively, EEGLAB STUDY to LIMO also generates such matrix using the following command line  
+`[\~\,\~\,neighbors] = std_prepare_neighbors(STUDY, ALLEEG, 'force', 'on')`
 
 For group-level analysis, we need to define a minimal dataset of electrodes. The [limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m) function allows creating this minimal cap (hardcoded with a minimum of 3 subjects line 35) by loading all LIMO.mat from all the subjects in a study. Note that the function itself only creates those variables that still need to be saved on the drive. You may also want to visualize and edit the channeighbstructmat. This is done using the [LIMO Tools](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_tools.m) interface --> create or edit an expected chanloc file.
 
-### usage:
-[expected_chanlocs, channeighbstructmat] = [limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)('my_list_of_subjects_LIMO_files.txt')
-save('my_gp_level_chanlocs.mat','expected_chanlocs','channeighbstructmat')
+### Usage:
+_[expected_chanlocs, channeighbstructmat] = [limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)('my_list_of_subjects_LIMO_files.txt')  
+save('my_gp_level_chanlocs.mat','expected_chanlocs','channeighbstructmat')_  
 
-### alternatives
-EEGLAB STUDY to LIMO also generates such matrix using the following command line  
-[\~\,\~\,neighbors] = std_prepare_neighbors(STUDY, ALLEEG, 'force', 'on');  
-  
-*Templates* are available from [FieldTrip](http://www.fieldtriptoolbox.org/template/neighbours/)   
+### Templates:  
+You can find some examples from [FieldTrip](http://www.fieldtriptoolbox.org/template/neighbours/)   
 
-### known issue with windows 8
-somehow win8 and matlab interact in a strange way, and editing the neighbourhood marix fails when clicking outside the window to finish to edit ?? 
+### Known issue with windows 8
+Somehow win8 and Matlab interact in a strange way, and editing the neighbourhood matrix fails when clicking outside the window to finish to edit ?? 
 
 # Edit the resulting matrix
 

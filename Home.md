@@ -6,6 +6,10 @@ The stable version 1.5, being more or less what was described in the toolbox art
  
 The LIMO dataset (preprocessed data) can also be found on DataShare - please cite those data as: Guillaume, Rousselet. (2016). LIMO EEG Dataset, University of Edinburgh, Centre for Clinical Brain Sciences. http://dx.doi.org/10.7488/ds/1556
 
+## Tutorial
+
+There is a [walkthrough tutorial](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki) to explore with real data (almost) all options available.
+
 ## Using the wiki  
 
 There is plenty of documentation in the help folder but ideally, everything should be in the [wiki](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki) for easy updating. Feel free to let us know what you want to see here. If you are a user and found the tool useful for your research, we would be grateful for your contribution to the wiki. You can also check our [open contribution page](https://github.com/LIMO-EEG-Toolbox/Open-Contributions) if you want to get involved in programming. 

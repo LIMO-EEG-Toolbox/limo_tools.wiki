@@ -70,6 +70,7 @@ Once the design is created, parameters (and effects) are estimated.
 
 |_LIMO.model_                    |= information about the statistics|
 |:-------------------------------|:---------------------------------|
+|_LIMO.model.model_df_           |= df [effect, error]|  
 |_LIMO.model.conditions_df_      |= df [effect, error]|  
 |_LIMO.model.interactions_df_    |= df [effect, error]|  
 |_LIMO.model.continuous_df_      |= df [effect, error]|  

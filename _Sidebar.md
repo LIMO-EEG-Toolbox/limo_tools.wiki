@@ -28,5 +28,7 @@
 [Debugging 1st level errors](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/debugging-1st-level-stats)  
 [Skip 1st level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Skipping-1st-level-analyses)  
 
-[LIMO files](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/LIMO-files)  
+# Understanding LIMO files  
+
+[LIMO.mat fields](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/LIMO-files)  
 [Files dimensions](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/information-and-dimensions-about-files-on-drive)

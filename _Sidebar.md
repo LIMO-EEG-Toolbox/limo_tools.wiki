@@ -4,8 +4,8 @@
 
 # 1st level analyses
 
-[Defining conditions](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Defining-conditions)  
-~ categorical.txt ~continuous.txt files
+[Defining conditions](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Defining-conditions) defining  
+~ categorical.txt ~continuous.txt 
 
 # 2nd level analyses
 

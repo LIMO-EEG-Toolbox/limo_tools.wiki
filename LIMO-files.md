@@ -78,23 +78,29 @@ Once the design is created, parameters (and effects) are estimated.
 
 # 2nd level analysis using mass univariate approach
 
+|                 |   |
+|:----------------|:--|
+|_LIMO.dir_       |= where data are stored|  
+|_LIMO.Level_     |= 2| 
+
+|_LIMO.data_                    |= information about the data|  
+|:------------------------------|:---------------------------|
+|_LIMO.data.chanlocs_           |= channel locations for the cap|  
+|_LIMO.data.neighbouring_matrix_|= neighbourhood matrix|  
+|_LIMO.data.sampling_rate_      |= a consistent aken across all subjects|  
+
 ## One sample t-test (limo_trimci.m)
 
 Computes a one-sample t-test using 20% trimmed mean and winsorized variance. Once the data are selected the LIMO.mat contains the following information is created  
 
-_LIMO.dir_ = where data are stored  
-
-_LIMO.Level_ = 2  
-
-_LIMO.data.chanlocs_            = channel locations for the cap  
-_LIMO.data.neighbouring_matrix_ = neighbourhood matrix  
-_LIMO.data.data_                = names of the files to read  
-_LIMO.data.data_dir_            = directories of the files to read   
-_LIMO.data.sampling_rate_       = taken across all subjects  
-_LIMO.data.trim1_               = starting frame (the latest across subjects)  
-_LIMO.data.start_               = starting time  
-_LIMO.data.trim2_               = ending frame (the earliest across subjects)  
-_LIMO.data.end_                 = ending time   
+|                               |                            |  
+|:------------------------------|:---------------------------|
+|_LIMO.data.data_               |= names of the files to read|  
+|_LIMO.data.data_dir_           |= directories of the files to read|   
+|_LIMO.data.trim1_              |= starting frame (the latest across subjects)|  
+|_LIMO.data.start_              |= starting time|  
+|_LIMO.data.trim2_              |= ending frame (the earliest across subjects)|  
+|_LIMO.data.end_                |= ending time|   
 
 ## Two samples t-test (limo_yuen_ttest.m): 
 

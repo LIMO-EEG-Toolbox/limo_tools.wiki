@@ -4,16 +4,17 @@
 
 _LIMO.Level_ = 1  
 
-_LIMO.data_                     = information about the data  
-_LIMO.data.data_dir_            = directory where to read them    
-_LIMO.data.data_                = file name  
-_LIMO.data.chanlocs_            = import channel location information  
-_LIMO.data.start_               = when to start the analysis  
-_LIMO.data.end_                 = when to stop the analysis  
-_LIMO.data.sampling_rate_       = sampliong rate of the data  
-_LIMO.data.Cat_                 = Categorical variable(s)  
-_LIMO.data.Cont_                = Continuous variable(s)  
-_LIMO.data.neighbouring_matrix_ = matrix describing which electrodes are neighbours if bootstrap  
+|_LIMO.data_                    |= information about the data|  
+|:------------------------------|:---------------------------|
+|_LIMO.data.data_dir_           |= directory where to read them|    
+|_LIMO.data.data_               |= file name| 
+|_LIMO.data.chanlocs_           |= import channel location information|  
+|_LIMO.data.start_              |= when to start the analysis|  
+|_LIMO.data.end_                |= when to stop the analysis|  
+|_LIMO.data.sampling_rate_      |= sampliong rate of the data|  
+|_LIMO.data.Cat_                |= Categorical variable(s)|  
+|_LIMO.data.Cont_               |= Continuous variable(s)|  
+|_LIMO.data.neighbouring_matrix_|= matrix describing which electrodes are neighbours if bootstrap|  
 
 _LIMO.design_                   = information about the design 
 _LIMO.design.fullfactorial_     = 0/1 specify if interaction should be included  

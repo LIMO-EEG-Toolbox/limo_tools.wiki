@@ -4,7 +4,9 @@ LIMO MEEG is a free open source and open development toolbox for the statistical
 
 The stable version 1.5, being more or less what was described in the toolbox article. It is now archived and can be cited using the DOI as: LIMO Team; Pernet, Cyril; Rousselet, Guillaume; Gaspar, Carl; Chauveau, Nicolas. (2016). LIMO EEG v1.5, University of Edinburgh, Centre for Clinical Brain Sciences.http://dx.doi.org/10.7488/ds/1557
  
-The LIMO dataset (preprocessed data) can also be found on DataShare - please cite those data as: Guillaume, Rousselet. (2016). LIMO EEG Dataset, University of Edinburgh, Centre for Clinical Brain Sciences. http://dx.doi.org/10.7488/ds/1556
+## What is expected from your data
+
+Data per subject must be in subject-specific folders - LIMO will then create local copies/analyses per subject (1st level) and you can then run a group level analysis. The best option is to follow the [Brain Imaging Data Structure](https://bids.neuroimaging.io/) making working with EEGLAB/FieldTrip/LIMO easier.
 
 ## Tutorial
 
@@ -19,7 +21,7 @@ There is plenty of documentation in the help folder but ideally, everything shou
 LIMO EEG is based on a hierarchical linear model (a la [SPM](http://www.fil.ion.ucl.ac.uk/spm/)).   
 ![](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/help/HLM.jpg)
 
-The 1st level, consist in modelling all trials for each subject. This way we can derive parameter estimates for any effects. Not just the traditional categorical variables (e.g. 2*2 = 4 conditions) but also all sort of continuous variables - either controlled experimentally or measured as noise covariates.  
+The 1st level consists of modelling all trials for each subject. This way we can derive parameter estimates for any effects. Not just the traditional categorical variables (e.g. 2*2 = 4 conditions) but also all sort of continuous variables - either controlled experimentally or measured as noise covariates.  
 ![](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/help/Level1.jpg)
 
 The 2nd level analysis simply takes those parameter estimates and perform robust statistics of them. The point of [robust statistics](https://en.wikipedia.org/wiki/Robust_statistics) is that if data are normal, it's the same as the usual stats if not, it handles outliers and is more powerful.  

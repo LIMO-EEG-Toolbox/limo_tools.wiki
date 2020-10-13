@@ -11,3 +11,4 @@ The underlying data under the plot are returned: plotted_data = stat_values .* m
 
 # Basic Stats
 
+When using [Basic Stats](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Basic-Stats) to visualize and measure effect sizes in raw data and parameter estimates, the corresponding plotted data are returned in the workspace as under 'plotted_data.data' [lower bound highest density interval, central tendency estimate, higher bound highest density interval].

@@ -17,7 +17,7 @@
 
 # Checking and reporting results
 
-[Checking data under the plots]
+[Checking data under the plots](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Checking-data-under-the-plots)
 [Reporting results](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Reporting-results-differs-with-the-method-used)  
 
 # Understanding clustering

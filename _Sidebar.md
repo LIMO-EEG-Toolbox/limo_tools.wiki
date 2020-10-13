@@ -15,6 +15,9 @@
 
 [Repeated measures ANOVA](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Repeated-Measure-ANOVA)  
 
+# Checking and reporting results
+
+[Checking data under the plots]
 [Reporting results](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Reporting-results-differs-with-the-method-used)  
 
 # Understanding clustering

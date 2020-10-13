@@ -16,7 +16,7 @@ There is a [walkthrough tutorial](https://github.com/LIMO-EEG-Toolbox/limo_meeg/
 
 There is plenty of documentation in the help folder but ideally, everything should be in the [wiki](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki) for easy updating. Feel free to let us know what you want to see here. If you are a user and found the tool useful for your research, we would be grateful for your contribution to the wiki. You can also check our [open contribution page](https://github.com/LIMO-EEG-Toolbox/Open-Contributions) if you want to get involved in programming. 
 
-## quick overview  
+## Overview  
 
 LIMO EEG is based on a hierarchical linear model (a la [SPM](http://www.fil.ion.ucl.ac.uk/spm/)).   
 ![](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/help/HLM.jpg)

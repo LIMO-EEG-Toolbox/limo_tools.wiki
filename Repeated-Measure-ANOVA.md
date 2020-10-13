@@ -1,4 +1,4 @@
-The example taken is from [Wakeman and Henson (2015)](https://www.nature.com/articles/sdata20151) - these are the data we process during the EEGLAB workshop. In short, it's a 3*3 design for famous, unfamiliar, scrambled faces (factor 1) seen the 1st time, or repeated immediately or later (2nd factor). 
+The example taken is from [Wakeman and Henson (2015)](https://www.nature.com/articles/sdata20151) - these are the data we process during the EEGLAB workshop and in the [tutorial](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki). In short, it's a 3*3 design for famous, unfamiliar, scrambled faces (factor 1) seen the 1st time, or repeated immediately or later (2nd factor). 
 
 # One factor
 

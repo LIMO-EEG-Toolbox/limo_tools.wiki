@@ -30,7 +30,7 @@
 [Scripting 1st level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/scripting-1st-level-analysis)  
 [Debugging 1st level errors](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/debugging-1st-level-stats)  
 [Skip 1st level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Skipping-1st-level-analyses)  
-[Scipting 2nd level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/2nd-level-command-lines)
+[Scripting 2nd level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/2nd-level-command-lines)
 
 # Understanding LIMO files  
 

@@ -86,7 +86,7 @@ Fields | labels | X | Y | Z
 ## channeighbstructmat
 
 This is the binary matrix (1 and 0) use for the clustering. For a 64 electrodes set-up, channeighbstructmat will be a 64x64 matrix with 1 if 2 electrodes are neighbours, 0 otherwise.
-The default neighbours can be found in [fieldtrip](https://www.fieldtriptoolbox.org/template/neighbours/) and the conversion to channeighbstructmat can be done using the function template2neihbmat in [this github](https://github.com/LucaLaFisca/LIMO-for-FieldTrip).
+The default neighbours can be found in [fieldtrip](https://www.fieldtriptoolbox.org/template/neighbours/) and the conversion to channeighbstructmat can be done using the function template2neighbmat in [this github](https://github.com/LucaLaFisca/LIMO-for-FieldTrip).
 
 # How do I make those?
 

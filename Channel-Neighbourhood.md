@@ -38,6 +38,8 @@ The default neighbours can be found in [fieldtrip](https://www.fieldtriptoolbox.
 
 There is a single function for both subject and group analyses: [limo_expected_chanlocs](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/limo_expected_chanlocs.m)
 
+If you want to create the expected_chanlocs structure from the average channel positions, use: limo_avg_expected_chanlocs(PATH_TO_DERIVATIVES, model.defaults);
+
 ## For each subject
 
 `[expected_chanlocs, channeighbstructmat] = limo_expected_chanlocs('my_merged_subject_data.set')`

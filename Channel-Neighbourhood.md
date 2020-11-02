@@ -29,8 +29,6 @@ Fields | labels | X | Y | Z
 9	|	'FC5'	|	-3,2749	|	8,15713	|	5,6958
 10	|	'FC3'	|	-3,07692	|	10,1424	|	1,24235
 
-...
-
 ## channeighbstructmat
 
 This is the binary matrix (1 and 0) use for the clustering. For a 64 electrodes set-up, channeighbstructmat will be a 64x64 matrix with 1 if 2 electrodes are neighbours, 0 otherwise.

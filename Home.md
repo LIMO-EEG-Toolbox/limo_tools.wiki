@@ -22,10 +22,10 @@ LIMO EEG is based on a hierarchical linear model (a la [SPM](http://www.fil.ion.
 ![](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/help/HLM.jpg)
 
 The 1st level consists of modelling all trials for each subject. This way we can derive parameter estimates for any effects. Not just the traditional categorical variables (e.g. 2*2 = 4 conditions) but also all sort of continuous variables - either controlled experimentally or measured as noise covariates.  
-![](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/help/Level1.jpg)
+![](https://github.com/LIMO-EEG-Toolbox/limo_tools/blob/master/help/Level1.jpg)
 
 The 2nd level analysis simply takes those parameter estimates and perform robust statistics of them. The point of [robust statistics](https://en.wikipedia.org/wiki/Robust_statistics) is that if data are normal, it's the same as the usual stats if not, it handles outliers and is more powerful.  
-![](https://github.com/LIMO-EEG-Toolbox/limo_eeg/blob/master/help/Level2.jpg)
+![](https://github.com/LIMO-EEG-Toolbox/limo_tools/blob/master/help/Level2.jpg)
 
 Information on files and LIMO structure can be found on the '[information and dimensions about files on drive](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/information-and-dimensions-about-files-on-drive)' and '[LIMO files](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/LIMO-files)' pages.  
 

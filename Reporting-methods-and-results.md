@@ -1,6 +1,8 @@
 # Method
 
-When using LIMO tools, we recommend using the following text: _Statistical analysis was performed using a hierarchical linear model approach, as implemented in the LIMO EEG toolbox (Pernet et al., 2011). At the first level (subjects) a general linear model was set up with X regressors: [describe the regressors/conditions]. Parameter estimates were obtained using Ordinary Least Squares. At the second level (group), a robust [name the test used here] test was used testing [describe the experimental effect(s) tested]._
+When using LIMO tools, we recommend using the following text:  
+  
+_Statistical analysis was performed using a hierarchical linear model approach, as implemented in the LIMO EEG toolbox (Pernet et al., 2011). At the first level (subjects) a general linear model was set up with X regressors: [describe the regressors/conditions]. Parameter estimates were obtained using Ordinary Least Squares. At the second level (group), a robust [name the test used here] test was used testing [describe the experimental effect(s) tested]. Results are reported corrected for multiple testing using [maximum statistics/spatial-temporal clustering/TFCE] (Pernet et al., 2015)_
 
 # Reporting effects
 

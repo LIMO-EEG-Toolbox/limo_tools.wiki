@@ -2,6 +2,8 @@
 
 # [Tutorial](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki)
 
+# [Method and reporting boilerplates](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Reporting-methods-and-results)  
+
 # 1st level analyses
 
 [Defining conditions](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Defining-conditions) defining  
@@ -10,15 +12,13 @@
 # 2nd level analyses
 
 [Basic Stats](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Basic-Stats)  
-[Plotting conditions](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/Plotting-conditions)  
-[Plotting differences](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/Plotting-differences)  
-
 [Repeated measures ANOVA](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Repeated-Measure-ANOVA)  
 
-# Checking and reporting results
+# Getting effect sizes
 
 [Checking data under the plots](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Checking-data-under-the-plots)  
-[Reporting results](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Reporting-results-differs-with-the-method-used)  
+[Compute & Plot conditions](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/Plotting-conditions)  
+[Compute & Plot differences](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/Plotting-differences)  
 
 # Understanding clustering
 

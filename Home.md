@@ -1,8 +1,6 @@
 # What are limo tools for?  
 
-LIMO MEEG is a free open source and open development toolbox for the statistical analysis of MEEG data. It works under Matlab and reuses / is integrated with [EEGLAB](https://sccn.ucsd.edu/eeglab/). Together, this allows creating fully reproducible workflows, as explained in this [short YouTube video from the NeuroMatch conference](https://www.youtube.com/watch?v=fx6KIOh-jk0).
-
-[![BIDS-EEGLAB-LIMO-Workflow](https://github.com/LIMO-EEG-Toolbox/limo_meeg/blob/master/resources/images/nm.jpg)](https://youtu.be/fx6KIOh-jk0 "BIDS-EEGLAB-LIMO-Workflow")
+LIMO MEEG is a free open source and open development toolbox for the statistical analysis of MEEG data. It works under Matlab and reuses / is integrated with [EEGLAB](https://sccn.ucsd.edu/eeglab/). Together, this allows creating fully reproducible workflows, as explained in this [paper](https://www.frontiersin.org/articles/10.3389/fnins.2020.610388/full).
 
 The old version 1.5, is more or less what was described in the toolbox article. It is now archived and can be cited using the DOI as: LIMO Team; Pernet, Cyril; Rousselet, Guillaume; Gaspar, Carl; Chauveau, Nicolas. (2016). LIMO EEG v1.5, University of Edinburgh, Centre for Clinical Brain Sciences.http://dx.doi.org/10.7488/ds/1557
  

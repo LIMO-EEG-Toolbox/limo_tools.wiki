@@ -45,6 +45,16 @@ finally run limo_batch.m
 [LIMO_files, procstatus] = limo_batch('model specification',model,[])
 ```
 
+# Add contrasts
+
+Using limo_batch is the easiest option, for instance
+``` matlab
+contrast.LIMO_files      = all_my_LIMO.mat_files_as_list; 
+contrast.mat             = [1 1 1 -1 -1 -1 0 0 0 0 ; 0 0 0 1 1 1 -1 -1 -1 0];
+confiles                 = limo_batch('contrast only',[],contrast,STUDY); 
+``` 
+will compute 3 contrasts for all subjects listed in `contrast.LIMO_files`
+
 # Scripting per subject (making LIMO.mat)
 
 Below is an example of code that will run the analysis for one subject, this does the same job as calling limo_batch above but gives you access to lower level functions and can thus be adapted for each subject if needed.

@@ -48,7 +48,7 @@ dimension [channels x frames x cB/standard error/df/t/p values]
 
 ### ess_X.mat
 refers to a F contrast
-dimension [channels x frames x cB/standard error/df/t/p values].
+dimension [channels x frames x cB/standard error/df/F/p values].
 
 ---------------------------------------------------------------------------------------------------------------------------
 _if bootstrap is selected at import, in the newly created H0 subfolder we have similar files computed under H0 with n bootstrap (by default 800):_

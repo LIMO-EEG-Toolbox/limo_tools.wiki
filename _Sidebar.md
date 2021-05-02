@@ -32,8 +32,7 @@
 [Skip 1st level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Skipping-1st-level-analyses)  
 [Scripting 2nd level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/2nd-level-command-lines)
 
-# Getting metrics for single trials
-
+# [Getting metrics for single trials](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Single-trial-metrics)
 
 # Understanding LIMO files  
 

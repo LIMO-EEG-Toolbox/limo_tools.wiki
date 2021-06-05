@@ -6,7 +6,7 @@ In this section, we review how to plot a given condition using the LIMO EEG tool
 
 ## What are the CI?
 
-For each summary stat (e.g. the mean) we also plot the 95% credible intervals. These are generated using a Bayesian bootstrap. This means that for a given value, you can see the 95% probability the value is in that interval. 
+For each summary stat (e.g. the mean) we also plot the 95% Highest Density Intervals. These are generated using a Bayesian bootstrap. This means that for a given value, you can see the 95% probability the value is in that interval. 
 
 ## Summary stats for beta values
 

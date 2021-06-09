@@ -6,7 +6,7 @@ _LIMO tools --> check single trial weights --> select a list (.txt) of LIMO file
 
 # subjects_weighted_data.mat
 
-A structure that can be examined using the [Plot central tendency and differences](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Plotting-conditions) - the dimensions are such that all subjects weighted data are displayed for a given regressor.
+A structure that can be examined using the [Plot central tendency and differences](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Plotting-conditions) - the dimensions are such that all subjects data are displayed for a given weight decile.
 
 # Bias
 

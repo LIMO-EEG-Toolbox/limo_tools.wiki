@@ -9,7 +9,7 @@
 [Defining conditions](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Defining-conditions) defining  
 ~ categorical.txt ~continuous.txt 
 
-[Checking 1st level weights]()
+[Checking 1st level weights](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Checking-1st-level-weights)
 
 # 2nd level analyses
 

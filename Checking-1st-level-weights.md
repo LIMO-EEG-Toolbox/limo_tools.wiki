@@ -4,17 +4,21 @@ The default behaviour of LIMO is to use Weighted Least Squares, thereby each tri
 
 _LIMO tools --> check single trial weights --> select a list (.txt) of LIMO files and your channel location file_
 
-# subjects_weighted_data.mat
+## Subjects weighted data
 
-A structure that can be examined using the [Plot central tendency and differences](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Plotting-conditions) - the dimensions are such that all subjects data are displayed for a given weight decile.
+A structure (.mat) is computed and can be examined using the [Plot central tendency and differences](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Plotting-conditions) - the dimensions are such that all subjects data are displayed for a given weight decile.
 
-# Bias
+## Bias
 
 A ANOVA/t-test is computed on weights across all conditions, reveling if some conditions have different weight from the others, which should not be the case - unless the statistical model is mis-specified.    
 
-# Trail differences
+## Trail differences
 
 A t-test is computed comparing low vs. high trials across all conditions - thus ensuring there is no spatial bias as there is no a-priori reason for low weight trials to appear more often at a given location.
+
+# Command line
+
+`limo_CheckWeight(list_of_LIMO.mat,expected_chanlocs,'CheckBias','on','TestDifference','on','SingleSubjectAnalysis','off','PlotRank','off')`  
 
 
 

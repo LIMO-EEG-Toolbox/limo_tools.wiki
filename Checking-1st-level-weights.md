@@ -12,13 +12,15 @@ A structure (.mat) is computed and can be examined using the [Plot central tende
 
 A ANOVA/t-test is computed on weights across all conditions, reveling if some conditions have different weight from the others, which should not be the case - unless the statistical model is mis-specified.    
 
-## Trail differences
+## Trial differences
 
 A t-test is computed comparing low vs. high trials across all conditions - thus ensuring there is no spatial bias as there is no a-priori reason for low weight trials to appear more often at a given location.
 
 # Command line
 
-`limo_CheckWeight(list_of_LIMO.mat,expected_chanlocs,'CheckBias','on','TestDifference','on','SingleSubjectAnalysis','off','PlotRank','off')`  
+`limo_CheckWeight(list_of_LIMO.mat,expected_chanlocs,'CheckBias','on','TestDifference','on','SingleSubjectAnalysis','on','PlotRank','on')`  
+
+There is on option only available through command line: `'SingleSubjectAnalysis'` which allows to compute differences between low and high weight trials, subject-wise. This adds to the trial differences analysis which expect some consistency between subjects (as do any group level stats).
 
 
 

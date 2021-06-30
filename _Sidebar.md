@@ -16,9 +16,10 @@
 [Basic Stats](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Basic-Stats)  
 [Repeated measures ANOVA](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Repeated-Measure-ANOVA)  
 
-# Getting effect sizes
+# Plots and effect sizes
 
 [Checking data under the plots](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Checking-data-under-the-plots)  
+Reordering plots
 [Compute & Plot conditions](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/Plotting-conditions)  
 [Compute & Plot differences](https://github.com/LIMO-EEG-Toolbox/limo_eeg/wiki/Plotting-differences)  
 

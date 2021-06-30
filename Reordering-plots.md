@@ -42,10 +42,5 @@ title('Results reordered');
 Display(find(Display==0))=NaN; 
 colormap(limo_color_images(Display));
 ```
-```matlab
-load('LIMO.mat')
-Display = F_values(reorder,:);
-limo_display_image(LIMO,F_values(reorder,:),mask(reorder,:),'Results reordered',0);
-set(gca,'YTickLabel', wanted_order);
-```
+
 

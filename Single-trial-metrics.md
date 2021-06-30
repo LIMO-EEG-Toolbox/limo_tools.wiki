@@ -1,6 +1,6 @@
 # Basic trial metrics
 
-`[DT,TP,AC] = limo_trialmetric(data, 'sampling_frequency', 250)` with data your EEG in 2D or 3D (channels * time * trials) returns 
+`[DT,TP,AC] = limo_trialmetric(data, 'sampling_frequency', 250)` with data, the EEG in 2D or 3D (channels * time * trials) 
 
 `DT` is simply the standard deviation over time.  
 `TP` is the total power - no need to known anything about sampling, use [Parseval's thorem](https://en.wikipedia.org/wiki/Parseval%27s_theorem) and integrate in the time domain.  
@@ -8,7 +8,7 @@
 
 # Trial weights and outliers
 
-`[dist,out,rf,w1,w2] = limo_pcout(data)` with data in 2D (trials * frames) a returns  
+`[dist,out,rf,w1,w2] = limo_pcout(data)` with data the EEG in 2D (trials * frames)  
 
 `dist` is a distance value for each trial. This is what is use by [limo_WLS.m](https://github.com/LIMO-EEG-Toolbox/limo_tools/blob/master/limo_WLS.m) to weight trials. The Principal Component Projection, performs a PCA over time retaining 99% of the variance, and `rf`, tells you how many components were removed - because EEG is autocorrelated, removing 1% reduces a lot the dimensionality, making distances between trials more visible.  
 

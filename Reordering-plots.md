@@ -14,9 +14,15 @@ Because the plotted results are available in the workspace, so there is no need 
 
 For instance, for channels, the current plot is 
 ```matlab
-Ylabels = arrayfun(@(x)(x.labels), LIMO.data.chanlocs, 'UniformOutput', false);  
+current_order = arrayfun(@(x)(x.labels), LIMO.data.chanlocs, 'UniformOutput', false);  
 ```
-Assuming you have created a vector `wanted_order` of the labels, getting the index can be done in a simple loop such as: 
+Assuming you have created a vector `wanted_order` of the labels, par instance split per hemisphere. Often in EEG this is a simple odd/even channel number so the wanted_order could be  
+
+```matlab
+wanted_order = [current_order(1:2:length(current_order)) current_order(2:2:length(current_order))];  
+```
+
+Getting the index can be done in a simple loop such as: 
 ```matlab
 for c=length(wanted_order):-1:1`
     reorder(c) = find(strcmpi(wanted_order{c},current_order));

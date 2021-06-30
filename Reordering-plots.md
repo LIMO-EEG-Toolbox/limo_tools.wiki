@@ -4,7 +4,7 @@ The default view shows results organized as per acquisition (channel), decomposi
 
 By default, the full brain analysis results will show you the channel/IC/source in the Y axis and time or frequency in the x axis.  
 
-Because the plotted results are available in the workspace, so there is no need to call functions manually to replot results. For instance, after an image all results using spatial-temporal clustering, the F_values and mask variables appear in the workspace. The plot is simply `imagesc(F_values.*(mask>0)`). Note I use mask>0 as mask it not binary, but reports the different clusters.
+Because the plotted results are available in the workspace, so there is no need to call functions manually to replot results. For instance, after an image all results using spatial-temporal clustering, the mask variable appear in the workspace. The plot is simply `imagesc(stat_values.*(mask>0)`). Note I use mask>0 as mask it not binary, but reports the different clusters.
 
 ## Current and new channel/IC/source order
 
@@ -24,7 +24,7 @@ end
 ```
 Reploting is thus simply applying that new order, for instance:
 ```matlab
-imagesc(F_values(reorder,:).*(mask>0)`
+imagesc(stat_values(reorder,:).*(mask>0)`
 ```
 
 ## Replot
@@ -35,6 +35,8 @@ We can also use a little of the _limo_tools_ magic to get better looking plots.
 
 ```matlab
 figure
+load('my_anova_effect.mat')
+F_values=Rep_ANOVA(:,:,1);
 Display = F_values.*(mask>0); 
 imagesc(Display(reorder,:));  
 set(gca,'YTickLabel', wanted_order);

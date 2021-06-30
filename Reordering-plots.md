@@ -1,6 +1,6 @@
-# The default 'view'
+## The default 'view'
 
 
-# Current and new order
+## Current and new order
 
-# Replot
+## Replot

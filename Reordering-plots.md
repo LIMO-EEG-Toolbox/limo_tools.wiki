@@ -24,7 +24,7 @@ wanted_order = [current_order(1:2:length(current_order)) current_order(2:2:lengt
 
 Getting the index can be done in a simple loop such as: 
 ```matlab
-for c=length(wanted_order):-1:1`
+for c=length(wanted_order):-1:1
     reorder(c) = find(strcmpi(wanted_order{c},current_order));
 end
 ```

@@ -51,4 +51,6 @@ Display(find(Display==0))=NaN;
 colormap(limo_color_images(Display));
 ```
 
+For the Wakeman and Henson (2015) main face effect, this gives the following difference between plots  
+![plot with different channel order](https://github.com/LIMO-EEG-Toolbox/limo_meeg/blob/master/resources/images/plots_reordered.jpg)
 

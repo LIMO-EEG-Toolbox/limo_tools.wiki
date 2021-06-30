@@ -39,6 +39,8 @@ Display = F_values.*(mask>0);
 imagesc(Display(reorder,:));  
 set(gca,'YTickLabel', wanted_order);
 title('Results reordered');
+Display(find(Display==0))=NaN; 
+colormap(limo_color_images(Display));
 ```
 ```matlab
 load('LIMO.mat')

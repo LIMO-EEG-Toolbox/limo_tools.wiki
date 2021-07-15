@@ -10,7 +10,7 @@ The batch means it uses psom to create a pipeline, processing subjects in parall
 # Use psom report feature
 
 _PIPE_history.txt_ tells you which job fails  
-`psom_pipeline_visu(path_to_psom_subject,'log',job_name)` will tell you what went wrong (with job name the name of the job that failed)
+`psom_pipeline_visu(path_to_psom_subject,'log',job_name)` will tell you what went wrong (with `job_name` the name of the job that failed)
 
 ## re-running the pipeline
 

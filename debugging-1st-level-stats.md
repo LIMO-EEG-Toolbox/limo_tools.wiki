@@ -19,7 +19,7 @@ One advantage of pipelines is that it re-runs the analysis only from where it fa
 `load limo_pipeline_*.mat` and the pipeline structure is listed  
 `pipeline.import` contains the command, the file to read and events for the design  
 `pipeline.design` contains the command and   
-`pipeline.glm`
+`pipeline.glm`  
 `pipeline.n_contrast`  
 
 ## re-run the whole pipeline   

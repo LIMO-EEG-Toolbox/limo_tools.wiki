@@ -23,7 +23,7 @@ One advantage of pipelines is that it re-runs the analysis only from where it fa
 `pipeline.n_contrast`  
 
 ## re-run the whole pipeline   
-1st, reset the pipeline options (for instance same as in limo)batch)  
+1st, reset the pipeline options (for instance same as in limo_batch)  
 `opt.mode                = 'session'; % run in the current session -- see psom for other options // in batch we use parfor`  
 `opt.max_queued          = Inf; % with a maximum of possible sessions`  
 `opt.time_between_checks = 2; % and 2sec between job submission`  

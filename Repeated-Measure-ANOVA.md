@@ -42,6 +42,23 @@ Rep_ANOVA_Factor_1.mat is the familiarity effect, Rep_ANOVA_Factor_2.mat is the 
 
 The only limit to the number of factors is your number of subjects, as long as you have more subjects than the total number of cells (product of factor levels) then LIMOEEG can compute it.
 
+## Group * repeated measures
+
+If you have more than one group, all of the above applies. LIMO MEEG will also compute the group effect and all the interaction group by factors.
+
+# Post-hoc Contrasts
+
+When you have many factors and groups, post-hoc contrasts are needed to understand and specify effects. Of course, you should also [plot the effects](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Plotting-differences) to see and show that directly.
+
+You can already see what has been computed in `LIMO.design.C`, which are the contrasts used to compute the effects (with the names in `LIMO.design.effects`). Let's go back to our 3 (faces) *3 (repetition) design. Say you want to know if famous and unfamiliar faces have a stronger repetition effect than unfamiliar faces (i.e. that would be your guess from an interaction effect, but this needs to be tested, the interaction only says there is a difference). Assuming a design as [famous faces 1st repetition, famous faces 2nd repetition, famous faces 3rd repetition, scrambled faces 1st repetition, scrambled faces 2nd repetition, scrambled faces 3rd repetition, unfamiliar faces 1st repetition, unfamiliar faces 2nd repetition, unfamiliar faces 3rd repetition] the following contrast would test your hypothesis: [0.5 0 -0.5 -1 0 1 0.5 0 -0.5]. 
+
+Let's break it down:
+- 1st, we want linear effects for repetitions, for instance for famous faces this would be [1 0 -1 0 0 0 0 0 0]
+- 2nd, we want to add famous and unfamiliar vs. scrambled hence the [0.5 0 -0.5 x x x 0.5 0 -0.5] vs [x x x 1 0 -1 x x x]
+- 3rd, we test famous+unfamiliar > scrambled, i.e. (famous+unfamiliar) - scrambled > 0 so we need to inverse the sign for scrambled (ie. -[1 0 -1] = [-1 0 1]) 
+- we can now understand the contrast as [1st repetition of (famous+unfamiliar) - scrambled] > [3rd repetition of (famous+unfamiliar) - scrambled] which the same as 1st repetition of (famous+unfamiliar) > 3rd repetition of (famous+unfamiliar) different from 1st repetition of scrambled > 3rd repetition of scrambled
+
+
 # A note on computations and the design matrix
 
 ## The statistical test
@@ -52,8 +69,3 @@ When there are more than 2 measures, there is no need to test all combinations. 
 
 ## The design matrix
 The design matrix shows only the total number of cells, ie a design with 6 measures or the 2*3 look exactly the same. This is because the data are organized in cells and pooled according to the factors.
-
-# Group * repeated measures
-
-If you have more than one group, all of the above applies. LIMO MEEG will also compute the group effect and all the interaction group by factors.
-

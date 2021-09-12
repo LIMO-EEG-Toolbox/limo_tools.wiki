@@ -58,6 +58,11 @@ Let's break it down:
 - 3rd, we test famous+unfamiliar > scrambled, i.e. (famous+unfamiliar) - scrambled > 0 so we need to inverse the sign for scrambled (ie. -[1 0 -1] = [-1 0 1]) 
 - we can now understand the contrast as [1st repetition of (famous+unfamiliar) - scrambled] > [3rd repetition of (famous+unfamiliar) - scrambled] which the same as 1st repetition of (famous+unfamiliar) > 3rd repetition of (famous+unfamiliar) different from 1st repetition of scrambled > 3rd repetition of scrambled
 
+## Post-hoc contrasts with group effect
+
+Because limo tools rely on a Hotelling T, the group effect and interactions are obtained by running an ANOVA on marginal means. This means:
+- for a given contrast, the group interaction is computed testing if groups differ for the contrast value (e.g. do group differ on the difference between condition A and B)  
+- there is no easy way to test for sub-groups differences (e.g. if you have three groups, but want to see if group 1 differ from 2+3, you have to do another model with 2 groups only)
 
 # A note on computations and the design matrix
 

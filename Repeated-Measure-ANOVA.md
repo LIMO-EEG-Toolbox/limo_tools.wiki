@@ -2,7 +2,7 @@ The example taken is from [Wakeman and Henson (2015)](https://www.nature.com/art
 
 # 1st level analysis
 
-For each subject, always go for a factorial design with all your conditions - that is here 9 conditions for 3*3 design. This is conceptually the same as computing 9 averages from which, across subjects, we compute the repeated measure ANOVA.
+For each subject, always go for a simple design with all your conditions - that is here 9 conditions for 3*3 design. This is conceptually the same as computing 9 averages from which, across subjects, we compute the repeated measure ANOVA.
 
 # 2nd level analysis
 

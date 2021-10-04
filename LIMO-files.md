@@ -14,7 +14,7 @@
 |_LIMO.data.data_               |= file name| 
 |_LIMO.data.data_dir_           |= directory where to read data|    
 |_LIMO.data.chanlocs_           |= import channel location information|  
-|_LIMO.data.sampling_rate_      |= sampliong rate of the data|
+|_LIMO.data.sampling_rate_      |= sampling rate of the data in Hz|
 |_LIMO.data.start_              |= when to start the analysis in ms|  
 |_LIMO.data.trim1_              |= where to start the analysis as matrix index| 
 |_LIMO.data.end_                |= when to stop the analysis in ms|

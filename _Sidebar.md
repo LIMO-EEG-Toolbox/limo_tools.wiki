@@ -16,6 +16,11 @@
 [Basic Stats](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Basic-Stats)  
 [Repeated measures ANOVA](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Repeated-Measure-ANOVA)  
 
+# Where can I get my results (t/F/p values and masks)
+
+[Results in the workspace](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Workspace_variables)  
+[Results in LIMO.cache](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/LIMO_cache)  
+
 # Plots and effect sizes
 
 [Checking data under the plots](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Checking-data-under-the-plots)  

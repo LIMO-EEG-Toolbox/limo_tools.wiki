@@ -35,4 +35,4 @@ Whenever you ask for results at a given threshold and method (say TDCE at p<0.05
 - what is the range of significant F/t values? `[min(LIMO.cache.fig.stats(LIMO.cache.fig.mask ~= 0)) max(LIMO.cache.fig.stats(LIMO.cache.fig.mask ~= 0))]`
 etc ..
 
-You can atually replot using `limo_display_image(LIMO,stat_values,mask,'your own title,0)  `
+You can atually replot using `limo_display_image(LIMO,LIMO.cache.fig.stats,LIMO.cache.fig.mask,'your own title,0)  `

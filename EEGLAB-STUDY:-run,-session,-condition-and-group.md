@@ -5,13 +5,13 @@ _Figure 1. Example of using EEGLAB STUDY_
 
 # What is expected
 
-Runs and Sessions follow the [BIDS](https://bids-specification.readthedocs.io/en/stable/99-appendices/09-entities.html) and [COBIDAS](https://cobidasmeeg.wordpress.com/2018/08/07/experimental-design-reporting/) definitions:  
-- runs: recordings with the same acquisition parameters from a given session
-- sessions: A session includes the time involved in completing all experimental tasks. This begins when a participant enters the research environment until he/she leaves it. Defining multiple sessions is appropriate when several identical or similar data acquisitions are planned and performed on all (or most) participants, often in the case of some intervention between sessions (e.g., training or therapeutics) or for longitudinal studies.
-- conditions: these are the experimental task conditions within each run, NEVER use this for LIMO 1st level analysis.
-- groups: these are the experimental participants groups, this is used by LIMO to create specific file reports per groups, to be used at the group level.
+Experimental conditions in STUDY are only used for simple designs/analysis and not used because LIMO MEEG expects a single file with all single trials precomputed (see below). Similarly, all runs must be concatenated into a single .set file per session. **_This means that to use LIMO 1st level, a STUDY will only contains subjects, sessions, and possibly groups (if more than one, no need to specify otherwise)._**  
 
-Experimental conditions in STUDY are only used to simple designs/analysis and not used because LIMO EEG expect  single file with all single trials percomputed (see below). Similalry, all runs must be concateneated into a single .set file per session. _This means that to use LIMO 1st level, a STUDY will only contains subjects, sessions, and possibly groups (if more than one, no need to specify otherwise)._  
+Runs and Sessions follow the [BIDS](https://bids-specification.readthedocs.io/en/stable/99-appendices/09-entities.html) and [COBIDAS](https://cobidasmeeg.wordpress.com/2018/08/07/experimental-design-reporting/) definitions:  
+- runs: recordings with the same acquisition parameters from a given session. **ALWAYS set to 1**.
+- sessions: A session includes the time involved in completing all experimental tasks. This begins when a participant enters the research environment until he/she leaves it. Defining multiple sessions is appropriate when several identical or similar data acquisitions are planned and performed on all (or most) participants, often in the case of some intervention between sessions (e.g., training or therapeutics) or for longitudinal studies.
+- conditions: these are the experimental task conditions within each run. **NEVER use this for LIMO 1st level analysis**.
+- groups: these are the experimental participants groups, this is used by LIMO to create specific file reports per groups, to be used at the group level.  
 
 # Precompute STUDY measures
 

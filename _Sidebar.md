@@ -9,6 +9,8 @@
 [Defining conditions](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Defining-conditions) defining  
 ~ categorical.txt ~continuous.txt 
 
+[EEGLAB-STUDY: run, session, condition and group](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/EEGLAB-STUDY:-run,-session,-condition-and-group)
+
 [Checking 1st level weights](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Checking-1st-level-weights)
 
 # 2nd level analyses

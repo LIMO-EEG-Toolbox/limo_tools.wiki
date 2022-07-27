@@ -1,4 +1,4 @@
-Whenever you ask for results at a given threshold and method (say TDCE at p<0.05), an analysis is run to threshold data and get the equivalent under the null (i.e. on bootstrapped data if you have computed them) - the figure is displayed and variables are exported in the workspace.
+Whenever you ask for results at a given threshold and method (say TFCE at p<0.05), an analysis is run to threshold data and get the equivalent under the null (i.e. on bootstrapped data if you have computed them) - the figure is displayed and variables are exported in the workspace.
 
 # Workspace variables
 

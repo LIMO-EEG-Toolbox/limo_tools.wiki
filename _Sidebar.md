@@ -41,7 +41,7 @@
 [Debugging 1st level errors](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/debugging-1st-level-stats)  
 [Skip 1st level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Skipping-1st-level-analyses)  
 [Scripting 2nd level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/2nd-level-command-lines)
-[Getting stats results with a script]()
+[Getting stats results with a script](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Getting-stats-results-with-a-script)
 
 # [Getting metrics for single trials](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Single-trial-metrics)
 

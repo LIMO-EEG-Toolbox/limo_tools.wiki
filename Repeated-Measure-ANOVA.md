@@ -2,7 +2,7 @@
   
 - [Understanding factorial design with hierarchy](#Analyzing-a-factorial-design)
 - [Contrasts within the repeated measures model](#Post-hoc-Contrasts)
-- [Details on what is computed](#A-note-on-Hotelling-T^2,-computations-and-the-design-matrix)
+- [Details on what is computed](#A-note-on-Hotelling-test,-computations-and-the-design-matrix)
   
 # Analyzing a factorial design
 
@@ -72,7 +72,7 @@ Because limo tools rely on a Hotelling T, the group effect and interactions are 
 - for a given contrast, the group interaction is computed testing if groups differ for the contrast value (e.g. do group differ on the difference between condition A and B)  
 - there is no easy way to test for sub-groups differences (e.g. if you have three groups, but want to see if group 1 differ from 2+3, you have to do another model with 2 groups only)
 
-# A note on Hotelling T^2, computations and the design matrix
+# A note on Hotelling test, computations and the design matrix
 
 ## The statistical test
 The ANOVA uses a [Hotelling T^2 test](https://en.wikipedia.org/wiki/Hotelling%27s_T-squared_distribution). Since in a repeated measure design, we have multiple observations (Y), the data are multivariate by nature. It is thus natural to use a multivariate procedure. The advantage of Hotelling T^2 over a  Fisher ANOVA model is that it accounts for the covariance between measures and thus does not need post-hoc adjustment for sphericity.

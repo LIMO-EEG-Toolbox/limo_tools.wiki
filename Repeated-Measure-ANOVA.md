@@ -1,31 +1,39 @@
+<br/>
+  
+- [Understanding factorial design with hierarchy](#Analyzing-a-factorial-design)
+- [Contrasts within the repeated measures model](#Post-hoc-Contrasts)
+- [Details on what is computed](#A-note-on-Hotelling-T^2,-computations-and-the-design-matrix)
+  
+# Analyzing a factorial design
+
 The example taken is from [Wakeman and Henson (2015)](https://www.nature.com/articles/sdata20151) - these are the data we process during the EEGLAB workshop and in the [tutorial](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki). In short, it's a 3*3 design for famous, unfamiliar, scrambled faces (factor 1) seen the 1st time, or repeated immediately or later (2nd factor). 
 
-# 1st level analysis
+## 1st level analysis
 
 For each subject, always go for a simple design with all your conditions - that is here 9 conditions for 3*3 design. This is conceptually the same as computing 9 averages from which, across subjects, we compute the repeated measure ANOVA.
 
-# 2nd level analysis
+## 2nd level analysis
 
-## One repeated factor 
+### One repeated factor 
 
 Let's do a simple 1-factor design, comparing famous, unfamiliar, and scrambled faces. At the 1st level, we created contrasts pooling repetition levels (either via the LIMOEEG batch or EEGLAB study design). 
 
-### Making the design
+#### Making the design
 
 the GUI asks a series of questions
 _How many independent groups?_: here 1 (we have 1 group)
 _Enter repeated factors_: here 3 (we indicate 1 factor of 3 levels)
 _con or beta_: for this data we use con
 
-### Results
+#### Results
 
 Rep_ANOVA_Factor_1.mat contains all the F and p values. This can be seen using the image all result button.
 
-## Two factors
+### Two factors
 
 For this dataset, the true design is 2 factors: familiarity and repetition
 
-### Making the design
+#### Making the design
 
 the GUI asks a series of questions
 _How many independent groups?_: here 1 (we have 1 group)
@@ -34,15 +42,15 @@ _con or betas_: for this data we use betas
 
 when selecting Betas, it will ask which one to use, making reference to the 1st level design matrix (ie which condition is which and in which order, you got to know that - EEGLAB study design also have this info on display).
 
-### Results
+#### Results
 
-Rep_ANOVA_Factor_1.mat is the familiarity effect, Rep_ANOVA_Factor_2.mat is the repetition effect and Rep_ANOVA_Factor_3.mat is the interaction. This information is availbale in LIMO.design.effects.
+Rep_ANOVA_Factor_1.mat is the familiarity effect, Rep_ANOVA_Factor_2.mat is the repetition effect and Rep_ANOVA_Factor_3.mat is the interaction. This information is available in LIMO.design.effects.
 
-## More factors
+### More factors
 
 The only limit to the number of factors is your number of subjects, as long as you have more subjects than the total number of cells (product of factor levels) then LIMOEEG can compute it.
 
-## Group * repeated measures
+### Group * repeated measures
 
 If you have more than one group, all of the above applies. LIMO MEEG will also compute the group effect and all the interaction group by factors.
 
@@ -64,10 +72,12 @@ Because limo tools rely on a Hotelling T, the group effect and interactions are 
 - for a given contrast, the group interaction is computed testing if groups differ for the contrast value (e.g. do group differ on the difference between condition A and B)  
 - there is no easy way to test for sub-groups differences (e.g. if you have three groups, but want to see if group 1 differ from 2+3, you have to do another model with 2 groups only)
 
-# A note on computations and the design matrix
+# A note on Hotelling T^2, computations and the design matrix
 
 ## The statistical test
-The ANOVA uses a Hotelling T procedure. This is inherently a multivariate procedure since we have multiple observations (Y). The advantage of this procedure is that it accounts for the covariance between measures and thus does not need adjustment for sphericity.
+The ANOVA uses a [Hotelling T^2 test](https://en.wikipedia.org/wiki/Hotelling%27s_T-squared_distribution). Since in a repeated measure design, we have multiple observations (Y), the data are multivariate by nature. It is thus natural to use a multivariate procedure. The advantage of Hotelling T^2 over a  Fisher ANOVA model is that it accounts for the covariance between measures and thus does not need post-hoc adjustment for sphericity.
+
+Any test, main effect, interactions, or contrasts, is 'just' the averaging over subjects of some repetition and computing the [Mahalanobis distance](https://en.wikipedia.org/wiki/Mahalanobis_distance) between those means, and then adjusting for degrees of freedom. The pooling in the model is stored in LIMO.design.C and additional contrasts are stored in LIMO.contrasts. For the model, the corresponding df and dfe are stored in LIMO.design.df and LIMO-design.dfe. Note that, if you did not interpolate channels, you can end-up with different df and dfe (substituted by NaN) and this is ok as the bootstrap will also include those.
 
 ## Computations
 When there are more than 2 measures, there is no need to test all combinations. For instance, a factor with 3 levels A, B, C can be tested with a contrast F [1 -1 0; 1 0 -1]. This means that while this is useful to do an 'image all' in the results to see where there is an effect, the plots are pretty useless (you can still do it though). The best is to use LIMOEEG to use the 'basic stats': make a central tendency (e.g. mean of betas/con) per condition and visualize them to show the results, along with the data (e.g. mean of data).

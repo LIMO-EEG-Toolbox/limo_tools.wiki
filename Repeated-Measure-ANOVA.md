@@ -2,7 +2,7 @@
   
 - [Understanding factorial design with hierarchy](#Analyzing-a-factorial-design)
 - [Contrasts within the repeated measures model](#Post-hoc-Contrasts)
-- [Details on what is computed](#A-note-on-Hotelling-test,-computations-and-the-design-matrix)
+- [Details on what is computed](#A-note-on-Hotelling-test-computations-and-the-design-matrix)
   
 # Analyzing a factorial design
 

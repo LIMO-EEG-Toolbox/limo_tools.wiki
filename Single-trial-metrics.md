@@ -10,7 +10,7 @@
 
 `[dist,out,rf,w1,w2] = limo_pcout(data)` with data the EEG in 2D (trials * frames)  
 
-`dist` is a distance value for each trial. This is what is use by [limo_WLS.m](https://github.com/LIMO-EEG-Toolbox/limo_tools/blob/master/limo_WLS.m) to weight trials. The Principal Component Projection, performs a PCA over time retaining 99% of the variance, and `rf`, tells you how many components were removed - because EEG is autocorrelated, removing 1% reduces a lot the dimensionality, making distances between trials more visible.  
+`dist` is a distance value for each trial. `out` represent the outliers trials (containing boolean values of the same length as the number of trials for each electrode). This is what is use by [limo_WLS.m](https://github.com/LIMO-EEG-Toolbox/limo_tools/blob/master/limo_WLS.m) to weight trials. The Principal Component Projection, performs a PCA over time retaining 99% of the variance, and `rf`, tells you how many components were removed - because EEG is autocorrelated, removing 1% reduces a lot the dimensionality, making distances between trials more visible.  
 
 This distance is the combination of of `w1` which measures where are trials relative to each other (the kurtosis weighted robust Euclidian distance) and of `w2` which measures the scatter in the PCA space (the robust Euclidian distance). From dist, we can get `out`, the binary vector where False values represent outlier trials.  
 

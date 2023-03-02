@@ -16,6 +16,6 @@ You should have computed summary statistics for Beta values, with one file per c
 ## Computing and showing differences
 
 * Step 1: load the random effect menu, select the expected channel files and click the 'Make and plot a difference' button.
-* Step 2: select 2 single_subject files, then chose the alpha level for credible intervals and input the name of the file to save. 
+* Step 2: select 2 single_subject files (those computed using [limo_central_tendency_and_ci](https://github.com/LIMO-EEG-Toolbox/limo_tools/blob/master/limo_central_tendency_and_ci.m)), then chose the alpha level for credible intervals and input the name of the file to save. 
 * Step 3: select the (2nd level) directory that corresponds to the differences you want to show, select the LIMO.mat. A figure with the individual mean values and the difference with N% CI are shown.
 

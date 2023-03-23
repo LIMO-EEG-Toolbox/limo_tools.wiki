@@ -15,7 +15,7 @@
 
 # 2nd level analyses
 
-[Basic Stats](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Basic-Stats): LIMO tests and CI
+[Basic Stats](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Basic-Stats): LIMO tests and CI  
 [Repeated measures ANOVA](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Repeated-Measure-ANOVA)  
 
 # Where can I get my results (t/F/p values and masks)

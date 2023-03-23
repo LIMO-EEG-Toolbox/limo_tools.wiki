@@ -15,7 +15,7 @@
 
 # 2nd level analyses
 
-[Basic Stats](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Basic-Stats)  
+[Basic Stats](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Basic-Stats): LIMO tests and CI
 [Repeated measures ANOVA](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Repeated-Measure-ANOVA)  
 
 # Where can I get my results (t/F/p values and masks)
@@ -40,7 +40,7 @@
 [Scripting 1st level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/scripting-1st-level-analysis)  
 [Debugging 1st level errors](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/debugging-1st-level-stats)  
 [Skip 1st level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Skipping-1st-level-analyses)  
-[Scripting 2nd level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/2nd-level-command-lines)
+[Scripting 2nd level](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/2nd-level-command-lines)  
 [Getting stats results with a script](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Getting-stats-results-with-a-script)
 
 # [Getting metrics for single trials](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Single-trial-metrics)

@@ -6,6 +6,8 @@
 
 # 1st level analyses
 
+[Downsampling or not before analyzing](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Downsampling)  
+
 [Defining conditions](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Defining-conditions) defining  
 ~ categorical.txt ~continuous.txt 
 

@@ -1,4 +1,4 @@
-# LIMO batch outputs
+%# LIMO batch outputs
 
 When you run an analysis for multiple subjects, LIMO MEEG uses [limo_batch](https://github.com/LIMO-EEG-Toolbox/limo_tools/blob/master/limo_batch.m).
 
@@ -11,6 +11,8 @@ The batch means it uses psom to create a pipeline, processing subjects in parall
 
 _PIPE_history.txt_ tells you which job fails  
 `psom_pipeline_visu(path_to_psom_subject,'log',job_name)` will tell you what went wrong (with `job_name` the name of the job that failed)
+
+NOTE: 99% OF THE TIME, 1ST LEVEL ESTIMATION FAILURE IS DUE TO NOT HAVING ENOUGH TRIALS FOR THE TIME AND OR FREQUENCY SPACE SELECTED (SEE [HOW TO OPTIMIZE THIS](https://github.com/LIMO-EEG-Toolbox/limo_test_stats/wiki/Defining-outlier-trials-with-PCP#optimizing-the-experiment-trials-vs-sampling-rate)) - SIMPLY HAVING SMALLER WINDOWS OFTEN WORK, ALTERNATIVELY USE 'OLS' RATHER THAN 'WLS' TO ESTIMATE THE MODEL (NOT AS GOOD).
 
 ## re-running the pipeline
 

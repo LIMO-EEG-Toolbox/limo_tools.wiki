@@ -1,5 +1,7 @@
 # [Home](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki)
 
+[Code-Base-explainer](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Code-Base-explainer)
+
 # [Tutorial](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki)
 
 # [Method and reporting boilerplates](https://github.com/LIMO-EEG-Toolbox/limo_tools/wiki/Reporting-methods-and-results)  
